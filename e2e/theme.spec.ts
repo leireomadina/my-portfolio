@@ -1,34 +1,40 @@
-import { expect, test } from '@playwright/test'
+import { expect, test, type Page } from '@playwright/test'
 
 test.describe('theme toggle', () => {
+	const getToggle = (page: Page) =>
+		page.getByRole('button', { name: 'Dark theme' })
+
+	const expectTheme = async (page: Page, theme: 'dark' | 'light') => {
+		const isDark = theme === 'dark'
+		const html = page.locator('html')
+		if (isDark) {
+			await expect(html).toHaveClass(/\bdark\b/)
+		} else {
+			await expect(html).not.toHaveClass(/\bdark\b/)
+		}
+		await expect(getToggle(page)).toHaveAttribute(
+			'aria-pressed',
+			String(isDark)
+		)
+	}
+
 	test('switches the theme and keeps it after a reload', async ({ page }) => {
 		await page.goto('/')
-		const html = page.locator('html')
-		const toggle = page.getByRole('button', { name: 'Dark theme' })
+		const toggle = getToggle(page)
 
-		const expectTheme = async (theme: 'dark' | 'light') => {
-			const isDark = theme === 'dark'
-			if (isDark) {
-				await expect(html).toHaveClass(/\bdark\b/)
-			} else {
-				await expect(html).not.toHaveClass(/\bdark\b/)
-			}
-			await expect(toggle).toHaveAttribute('aria-pressed', String(isDark))
-		}
-
-		await expectTheme('light')
+		await expectTheme(page, 'light')
 
 		await toggle.click()
-		await expectTheme('dark')
+		await expectTheme(page, 'dark')
 
 		await page.reload()
-		await expectTheme('dark')
+		await expectTheme(page, 'dark')
 
 		await toggle.click()
-		await expectTheme('light')
+		await expectTheme(page, 'light')
 
 		await page.reload()
-		await expectTheme('light')
+		await expectTheme(page, 'light')
 	})
 
 	for (const colorScheme of ['light', 'dark'] as const) {
@@ -54,9 +60,7 @@ test.describe('theme toggle', () => {
 			expect(firstPaintClass?.split(' ').includes('dark')).toBe(
 				colorScheme === 'dark'
 			)
-			await expect(
-				page.getByRole('button', { name: 'Dark theme' })
-			).toHaveAttribute('aria-pressed', String(colorScheme === 'dark'))
+			await expectTheme(page, colorScheme)
 		})
 	}
 
@@ -68,6 +72,6 @@ test.describe('theme toggle', () => {
 
 		await page.goto('/')
 
-		await expect(page.locator('html')).not.toHaveClass(/\bdark\b/)
+		await expectTheme(page, 'light')
 	})
 })
