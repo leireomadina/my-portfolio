@@ -1,4 +1,4 @@
-import { renderAstroComponent } from '../test/helpers.ts'
+import { renderAstroComponent } from '../helpers.ts'
 import { describe, expect, it } from 'vitest'
 import BaseSection from '@components/BaseSection.astro'
 

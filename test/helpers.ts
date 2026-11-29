@@ -31,3 +31,17 @@ export async function renderAstroComponent<T extends AstroComponentFactory>(
 
 	return template.content
 }
+
+// A <template> drops <html>, <head> and <body>, so full pages are parsed as a document
+export async function renderAstroPage<T extends AstroComponentFactory>(
+	Component: T,
+	options: RenderOptions<T> = {}
+) {
+	const container = await AstroContainer.create()
+	const result = await container.renderToString(Component, {
+		...options,
+		partial: false,
+	})
+
+	return new DOMParser().parseFromString(result, 'text/html')
+}

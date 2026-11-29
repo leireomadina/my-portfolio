@@ -1,0 +1,19 @@
+pre-commit:
+  # One after the other: both rewrite the same files
+  piped: true
+  jobs:
+    - name: eslint
+      glob: '*.{js,mjs,cjs,ts,astro}'
+      run: pnpm exec eslint --fix --no-warn-ignored {staged_files}
+      stage_fixed: true
+    - name: prettier
+      glob: '*.{js,jsx,astro,ts,cjs,mjs,css,json,md}'
+      run: pnpm exec prettier --write --ignore-unknown {staged_files}
+      stage_fixed: true
+
+pre-push:
+  jobs:
+    - name: astro check
+      run: pnpm check
+    - name: vitest
+      run: pnpm test:run

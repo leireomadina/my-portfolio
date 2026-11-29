@@ -2,6 +2,10 @@ import { defineConfig } from 'astro/config'
 import vercel from '@astrojs/vercel'
 import sitemap from '@astrojs/sitemap'
 
+// The end-to-end tests serve the build locally, where Vercel's /_vercel/image
+// endpoint doesn't exist, so their build makes the images with Sharp instead
+const isE2eBuild = process.env.E2E === '1'
+
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://leireomadina.vercel.app',
@@ -15,7 +19,7 @@ export default defineConfig({
 		},
 	},
 	adapter: vercel({
-		imageService: true,
+		imageService: !isE2eBuild,
 		devImageService: 'sharp',
 	}),
 })

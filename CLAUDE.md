@@ -11,9 +11,10 @@ Personal single-page portfolio built with Astro and plain CSS, deployed to Verce
 - `pnpm dev` — dev server at `localhost:4321`
 - `pnpm build` / `pnpm preview` — production build to `dist/` and local preview
 - `pnpm check` — `astro check` type-checking (tsconfig extends `astro/tsconfigs/strict`)
-- `pnpm test` — Vitest (watch mode); `pnpm test --run` for a single pass
-- Single test file: `pnpm test --run test/BaseSection.test.ts`; single test by name: `pnpm test --run -t "all props"`
-- `pnpm lint:fix` — ESLint with auto-fix; `pnpm format` — Prettier write
+- `pnpm test` / `pnpm test:run` / `pnpm test:e2e` / `pnpm test:all` — see [Tests](#tests)
+- `pnpm lint` — ESLint; `pnpm lint:fix` — with auto-fix
+- `pnpm format:check` — Prettier check; `pnpm format` — Prettier write
+- Node and pnpm versions are pinned in `.nvmrc`, `engines` and `packageManager`.
 
 ## Astro docs
 
@@ -21,8 +22,8 @@ The project-scoped `astro-docs` MCP server (`.mcp.json`) exposes `search_astro_d
 
 ## Workflow
 
-- **Before calling a change done**, run `pnpm check`, `pnpm test --run` and `pnpm lint:fix`, plus `pnpm build` when config or dependencies changed. For visual changes, also check the page on the dev server in light and dark mode at mobile and desktop widths. The dev server sometimes keeps serving a component's old `<style>` CSS after an edit, even though the HTML updates. Check with `curl 'http://localhost:4321/src/components/<Name>.astro?astro&type=style&index=0&lang.css'`, then `touch` the file and reload the page to force a refresh.
-- **Git**: don't commit or push unless asked. Work on feature branches (`feat/…`) and match the existing commit message style: a short imperative sentence such as "Add …" or "Fix …".
+- **Before calling a change done**, run `pnpm check`, `pnpm test:run`, `pnpm lint` and `pnpm format:check`, plus `pnpm test:e2e` for changes to markup, styles or scripts, and `pnpm build` when config or dependencies changed. For visual changes, also check the page on the dev server in light and dark mode at mobile and desktop widths. The dev server sometimes keeps serving a component's old `<style>` CSS after an edit, even though the HTML updates. Check with `curl 'http://localhost:4321/src/components/<Name>.astro?astro&type=style&index=0&lang.css'`, then `touch` the file and reload the page to force a refresh.
+- **Git**: don't commit or push unless asked. Lefthook (`lefthook.yml`, installed by the `prepare` script on `pnpm install`) runs ESLint and Prettier with fixes on staged files before each commit, and `pnpm check` and `pnpm test:run` before each push. Work on feature branches (`feat/…`) and match the existing commit message style: a short imperative sentence such as "Add …" or "Fix …".
 - **Dependencies**: don't add any without asking, and add them only with `pnpm`.
 - **Keep this file current**: when a change moves something described here (section ids, class names, tokens, file locations), update this file in the same change.
 
@@ -33,6 +34,7 @@ The project-scoped `astro-docs` MCP server (`.mcp.json`) exposes `search_astro_d
   - `BaseLayout` builds the Person JSON-LD (structured data for search engines) from `person.json` (name, role, employer, location) and the `socials.json` links (`sameAs`). Keep `person.json` in sync with the visible page text.
   - `ExperienceCard` renders titles with `set:html`, so `experience.json` titles may contain HTML. The `.experience-card__highlight` class used inside that HTML is styled in `ExperienceCard.astro` with `:global()`, because scoped styles don't reach `set:html` content. Only use `set:html` for trusted content from `src/data/`, never for anything from outside the repo.
 - **Base building blocks**: `BaseSection` (`<section>` with optional `id`/`class`), `BaseWrapper`, `BaseCard`, and `Link` (handles external links) are reused across sections.
+- **Skip link**: `SkipLink` is the first element in `BaseLayout`'s `<body>` and points to `#main`, the `<main id="main" tabindex="-1">` in `index.astro`. Every page needs that `<main>`.
 - **In-page navigation**: the menu links come from `src/data/menu.json` (`#about`, `#socials`, `#experience`); those ids live on `AboutMe`, `Socials`, and the `BaseSection` in `Experience`. Keep them in sync when renaming sections.
 - **Heading outline**: one `<h1>` in `Header` with the name and role (matches the `<title>`); the tagline under it is a `<p>`, not a heading. Each section starts with an `<h2>` named like its menu link (About, Socials, Experience), visually hidden with the global `.visually-hidden` class until sections get visible titles; headings inside a section are `<h3>` (experience cards add an `<h4>` for the company).
 - **Menu** (`Menu.astro`): markup order is links → `<slot />` (Header passes `ThemeToggler`) → hamburger button, so DOM order matches the visual order on both layouts; don't reorder with CSS `order`. The button's `aria-expanded` is the only open/closed state: CSS derives the ✕, the overlay, the scroll lock and hiding the page behind it (mobile only, via `@media not all and (min-width: 680px)`). The script only flips the attribute.
@@ -58,9 +60,21 @@ The hard rules:
 - Check colour contrast in both themes.
 - Respect `prefers-reduced-motion` for any animation or transition.
 
-## Testing
+## Tests
 
-Add tests for new components, and for changes to a component's props, slots or rendered output. Style-only changes don't need one. Tests in `test/` render Astro components server-side with the experimental Astro Container API. Use `renderAstroComponent(Component, { props, slots })` from `test/helpers.ts`, which returns a DOM fragment you can query. Vitest runs in a custom `happy-dom` environment with Vite's SSR environment (`test/happy-dom-ssr-environment.ts`), configured through Astro's `getViteConfig` so aliases and styles work in tests. Vitest globals are off, so import `describe`/`it`/`expect` explicitly.
+- `pnpm test` — Vitest in watch mode; `pnpm test:run` — a single pass. One file: `pnpm test:run test/components/Menu.test.ts`; one test by name: `pnpm test:run -t "aria-controls"`.
+- `pnpm test:e2e` — Playwright (Chromium only). Its `webServer` builds the site with `E2E=1` and serves it with `astro preview` on port 4322, so it tests the production build. First run: `pnpm exec playwright install chromium`.
+- `pnpm test:all` — both.
+
+**Rules:** every component in `src/components/` (and `BaseLayout`) has a test file in `test/`, and every interactive behaviour (menu, theme toggle, skip link, navigation) has an end-to-end test in `e2e/`. Add or update them in the same change. No screenshot comparisons. Don't silence an axe violation with an exclusion: fix it or raise it.
+
+**Where tests go:** `test/` mirrors `src/`: `src/components/Menu.astro` → `test/components/Menu.test.ts`, `src/layouts/BaseLayout.astro` → `test/layouts/BaseLayout.test.ts`, `src/pages/index.astro` → `test/pages/index.test.ts`. Shared helpers (`helpers.ts`, `happy-dom-ssr-environment.ts`) stay at the root of `test/`.
+
+**Component tests (Vitest)** check what a component renders: elements, classes, attributes, links, data from `src/data/`. Behaviour belongs in Playwright. Tests render Astro components server-side with the experimental Astro Container API (pin Astro; it can break in minor releases). Use `renderAstroComponent(Component, { props, slots })` from `test/helpers.ts`, which returns a DOM fragment, or `renderAstroPage` for a whole page as a `Document` (`<html>`, `<head>`, meta). To render with other data, `vi.doMock` the JSON import and import the component dynamically (see `test/components/Experience.test.ts`). Vitest runs in a custom `happy-dom` environment with Vite's SSR environment (`test/happy-dom-ssr-environment.ts`), configured through Astro's `getViteConfig` so aliases and styles work, and only picks up `test/**/*.test.ts`. Globals are off, so import `describe`/`it`/`expect` explicitly.
+
+**End-to-end tests (Playwright)** live in `e2e/*.spec.ts` and emulate reduced motion and a light colour scheme by default (`playwright.config.ts`). `a11y.spec.ts` runs axe on the home page in light and dark at 375px and 1440px and fails on serious and critical violations.
+
+**Images:** on Vercel, images go through `/_vercel/image`, which doesn't exist locally. `E2E=1` turns off the Vercel image service in `astro.config.mjs`, so the test build makes the images with Sharp. Without the flag the build is unchanged. The e2e run overwrites `dist/` and `.vercel/output/` with the test build, so run `pnpm build` again before any `vercel deploy --prebuilt`.
 
 ## Conventions
 

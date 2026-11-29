@@ -1,0 +1,35 @@
+---
+interface Props {
+	href: string
+}
+
+const { href } = Astro.props
+---
+
+<a href={href} class="skip-link">Skip to content</a>
+
+<style>
+	.skip-link {
+		position: absolute;
+		top: 1rem;
+		left: 1rem;
+		z-index: 3;
+		padding: 0.5rem 1rem;
+		border: 2px solid var(--color-link);
+		background-color: var(--color-bg);
+		color: var(--color-link);
+		font-family: var(--font-body-regular);
+		font-size: var(--text-xs);
+		/* Off screen until it gets keyboard focus */
+		transform: translateY(calc(-100% - 2rem));
+
+		&:focus {
+			transform: none;
+		}
+	}
+
+	/* The target only takes focus so the next Tab starts there; it isn't a control */
+	:global(main[tabindex='-1']:focus) {
+		outline: none;
+	}
+</style>

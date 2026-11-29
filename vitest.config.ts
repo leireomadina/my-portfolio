@@ -4,7 +4,7 @@ import { getViteConfig } from 'astro/config'
 export default getViteConfig({
 	test: {
 		environment: './test/happy-dom-ssr-environment.ts',
-		/* for example, use global to avoid globals imports (describe, test, expect): */
-		// globals: true,
+		// Keeps Vitest away from the Playwright specs in e2e/
+		include: ['test/**/*.test.ts'],
 	},
 })
