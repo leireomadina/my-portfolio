@@ -2,6 +2,7 @@
 import '../styles/globals.css'
 import { person } from '@data/person.json'
 import { links as socialLinks } from '@data/socials.json'
+import SkipLink from '@components/SkipLink.astro'
 
 // Structured data so search engines know who the page is about (https://schema.org/Person)
 const site = Astro.site ?? new URL('https://leireomadina.vercel.app')
@@ -89,6 +90,7 @@ const personSchema = {
 		/>
 	</head>
 	<body>
+		<SkipLink href="#main" />
 		<slot />
 	</body>
 </html>

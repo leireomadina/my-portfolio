@@ -12,4 +12,7 @@
 !prettier.config.js
 !eslint.config.js
 !vitest.config.ts
+!playwright.config.ts
+!/e2e
+!lefthook.yml
 !README.md
