@@ -6,22 +6,29 @@ test.describe('theme toggle', () => {
 		const html = page.locator('html')
 		const toggle = page.getByRole('button', { name: 'Dark theme' })
 
-		await expect(html).not.toHaveClass(/\bdark\b/)
-		await expect(toggle).toHaveAttribute('aria-pressed', 'false')
+		const expectTheme = async (theme: 'dark' | 'light') => {
+			const isDark = theme === 'dark'
+			if (isDark) {
+				await expect(html).toHaveClass(/\bdark\b/)
+			} else {
+				await expect(html).not.toHaveClass(/\bdark\b/)
+			}
+			await expect(toggle).toHaveAttribute('aria-pressed', String(isDark))
+		}
+
+		await expectTheme('light')
 
 		await toggle.click()
-		await expect(html).toHaveClass(/\bdark\b/)
-		await expect(toggle).toHaveAttribute('aria-pressed', 'true')
+		await expectTheme('dark')
 
 		await page.reload()
-		await expect(html).toHaveClass(/\bdark\b/)
-		await expect(toggle).toHaveAttribute('aria-pressed', 'true')
+		await expectTheme('dark')
 
 		await toggle.click()
-		await expect(html).not.toHaveClass(/\bdark\b/)
+		await expectTheme('light')
+
 		await page.reload()
-		await expect(html).not.toHaveClass(/\bdark\b/)
-		await expect(toggle).toHaveAttribute('aria-pressed', 'false')
+		await expectTheme('light')
 	})
 
 	for (const colorScheme of ['light', 'dark'] as const) {
