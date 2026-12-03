@@ -18,4 +18,19 @@ describe('Home page', () => {
 			expect(page.getElementById(id)).not.toBeNull()
 		}
 	})
+
+	it('underlines only the links inside running text', async () => {
+		const page = await renderAstroPage(Index)
+
+		const inlineLinks = [...page.querySelectorAll('a.link--inline')]
+		expect(inlineLinks.length).toBeGreaterThan(1)
+		for (const link of inlineLinks) {
+			expect(
+				link.closest('.about__intro--job, .experience-card__company')
+			).not.toBeNull()
+		}
+		expect(
+			page.querySelectorAll('.menu a.link--inline, .socials-nav a.link--inline')
+		).toHaveLength(0)
+	})
 })

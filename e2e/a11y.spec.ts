@@ -11,10 +11,6 @@ for (const colorScheme of ['light', 'dark'] as const) {
 		test(`home has no serious or critical axe violations (${colorScheme}, ${viewportName})`, async ({
 			page,
 		}) => {
-			// Light-theme contrast fails AA: --color-link #46ac6c (2.54:1) and --color-accent #d46072 (3.28:1) on #f2f2f2. Re-enable when the tokens are fixed.
-			// See https://github.com/leireomadina/my-portfolio/issues/24
-			test.fixme(colorScheme === 'light')
-
 			await page.setViewportSize(viewport)
 			await page.emulateMedia({ colorScheme })
 			await page.goto('/')

@@ -4,16 +4,24 @@ interface Props {
 	title: string
 	class?: string
 	isExternalLink?: boolean
+	isInline?: boolean
 }
 
 // `...rest` passes the parent's scope attribute, so the parent can style this link
-const { href, title, isExternalLink, class: className, ...rest } = Astro.props
+const {
+	href,
+	title,
+	isExternalLink,
+	isInline,
+	class: className,
+	...rest
+} = Astro.props
 ---
 
 <a
 	href={href}
 	title={title}
-	class:list={['link', className]}
+	class:list={['link', { 'link--inline': isInline }, className]}
 	target={isExternalLink ? '_blank' : '_self'}
 	rel={isExternalLink ? 'noopener noreferrer' : null}
 	{...rest}
@@ -26,5 +34,21 @@ const { href, title, isExternalLink, class: className, ...rest } = Astro.props
 	.link:visited {
 		font-family: var(--font-body-regular);
 		color: var(--color-link);
+	}
+
+	.link--inline {
+		text-decoration: underline;
+		text-underline-offset: 0.15em;
+		text-decoration-thickness: max(1px, 0.05em);
+
+		@supports (color: color-mix(in srgb, red 50%, transparent)) {
+			text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+		}
+
+		&:hover,
+		&:focus-visible {
+			text-decoration-thickness: max(2px, 0.1em);
+			text-decoration-color: currentColor;
+		}
 	}
 </style>
