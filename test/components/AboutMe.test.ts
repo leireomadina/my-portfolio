@@ -25,6 +25,7 @@ describe('AboutMe', () => {
 		expect(link?.getAttribute('title')).toBe(`Visit ${name}'s website`)
 		expect(link?.getAttribute('target')).toBe('_blank')
 		expect(link?.getAttribute('rel')).toContain('noopener')
+		expect(link?.classList.contains('link--inline')).toBe(true)
 		expect(job?.textContent).toContain(description)
 	})
 

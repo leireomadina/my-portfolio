@@ -32,8 +32,16 @@ const { id, title, company, url, projects, tags, date } = Astro.props
 			>
 			{
 				url ? (
-					<Link href={url} title={company} isExternalLink>
-						<h4 class="experience-card__subtitle">{company}</h4>
+					<Link
+						href={url}
+						title={company}
+						isExternalLink
+						isInline
+						class="experience-card__link"
+					>
+						<h4 class="experience-card__subtitle experience-card__subtitle--link">
+							{company}
+						</h4>
 					</Link>
 				) : (
 					<h4 class="experience-card__subtitle">{company}</h4>
@@ -111,6 +119,15 @@ const { id, title, company, url, projects, tags, date } = Astro.props
 		margin: 0 0 2rem 0;
 		font-size: var(--text-m);
 		font-weight: 400;
+	}
+
+	.experience-card__link {
+		align-self: flex-start;
+		font-size: var(--text-m);
+	}
+
+	.experience-card__subtitle--link {
+		margin: 0;
 	}
 
 	/* Keeps lines readable on wide screens */

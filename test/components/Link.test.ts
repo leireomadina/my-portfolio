@@ -51,4 +51,16 @@ describe('Link', () => {
 
 		expect(result.querySelector('a.link.menu__link')).not.toBeNull()
 	})
+
+	it('adds the inline modifier only when isInline is set', async () => {
+		const inline = await renderAstroComponent(Link, {
+			props: { href: '#', title: 'Link', isInline: true },
+		})
+		const plain = await renderAstroComponent(Link, {
+			props: { href: '#', title: 'Link' },
+		})
+
+		expect(inline.querySelector('a.link.link--inline')).not.toBeNull()
+		expect(plain.querySelector('a.link--inline')).toBeNull()
+	})
 })

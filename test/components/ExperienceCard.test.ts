@@ -37,7 +37,9 @@ describe('ExperienceCard', () => {
 		const link = result.querySelector('.experience-card__company a')
 		expect(link?.getAttribute('href')).toBe('https://www.kaytek.es/')
 		expect(link?.getAttribute('rel')).toContain('noopener')
-		expect(link?.querySelector('h4')?.textContent).toBe('Kaytek')
+		expect(link?.querySelector('h4')?.textContent?.trim()).toBe('Kaytek')
+		expect(link?.classList.contains('link--inline')).toBe(true)
+		expect(link?.textContent).not.toMatch(/\b(at|as)\b/)
 		expect(
 			result.querySelector('.experience-card__company')?.textContent
 		).toContain('at')
