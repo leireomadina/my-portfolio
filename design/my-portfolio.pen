@@ -476,7 +476,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "images/my-portfolio/leire.jpg",
+                            "url": "../src/assets/images/leire.jpg",
                             "mode": "cover"
                           },
                           "width": 144,
@@ -1764,7 +1764,7 @@
                           "fill": {
                             "type": "image",
                             "enabled": true,
-                            "url": "images/my-portfolio/leire.jpg",
+                            "url": "../src/assets/images/leire.jpg",
                             "mode": "cover"
                           },
                           "width": 526,
