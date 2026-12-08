@@ -114,7 +114,7 @@
                           "lineHeight": "$line-height",
                           "fontFamily": "$font-title",
                           "fontSize": "$text-hero",
-                          "fontWeight": "700"
+                          "fontWeight": "$weight-regular"
                         }
                       ]
                     },
@@ -133,7 +133,7 @@
                           "lineHeight": "$line-height",
                           "fontFamily": "$font-title",
                           "fontSize": "$text-hero",
-                          "fontWeight": "700"
+                          "fontWeight": "$weight-regular"
                         }
                       ]
                     },
@@ -152,7 +152,7 @@
                           "lineHeight": "$line-height",
                           "fontFamily": "$font-title-italic",
                           "fontSize": "$text-hero",
-                          "fontWeight": "700",
+                          "fontWeight": "$weight-regular",
                           "fontStyle": "italic"
                         },
                         {
@@ -164,7 +164,7 @@
                           "lineHeight": "$line-height",
                           "fontFamily": "$font-title",
                           "fontSize": "$text-hero",
-                          "fontWeight": "700"
+                          "fontWeight": "$weight-regular"
                         },
                         {
                           "type": "text",
@@ -175,7 +175,7 @@
                           "lineHeight": "$line-height",
                           "fontFamily": "$font-title-italic",
                           "fontSize": "$text-hero",
-                          "fontWeight": "700",
+                          "fontWeight": "$weight-regular",
                           "fontStyle": "italic"
                         }
                       ]
@@ -1238,7 +1238,10 @@
               "id": "IpBj3",
               "name": "Footer",
               "width": "fill_container",
-              "padding": 16,
+              "padding": [
+                40,
+                16
+              ],
               "children": [
                 {
                   "type": "text",
@@ -1357,11 +1360,11 @@
                           "id": "idAzk",
                           "name": "Headline line 1 run",
                           "fill": "$color-text",
-                          "content": "I build digital products",
+                          "content": "I build digital products with",
                           "lineHeight": "$line-height",
                           "fontFamily": "$font-title",
                           "fontSize": "$text-hero",
-                          "fontWeight": "700"
+                          "fontWeight": "$weight-regular"
                         }
                       ]
                     },
@@ -1373,17 +1376,6 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "Ganwt",
-                          "name": "Headline line 2 run",
-                          "fill": "$color-text",
-                          "content": "with ",
-                          "lineHeight": "$line-height",
-                          "fontFamily": "$font-title",
-                          "fontSize": "$text-hero",
-                          "fontWeight": "700"
-                        },
-                        {
-                          "type": "text",
                           "id": "soJbQ",
                           "name": "Headline line 2 run",
                           "fill": "$color-accent",
@@ -1391,7 +1383,7 @@
                           "lineHeight": "$line-height",
                           "fontFamily": "$font-title-italic",
                           "fontSize": "$text-hero",
-                          "fontWeight": "700",
+                          "fontWeight": "$weight-regular",
                           "fontStyle": "italic"
                         },
                         {
@@ -1403,7 +1395,7 @@
                           "lineHeight": "$line-height",
                           "fontFamily": "$font-title",
                           "fontSize": "$text-hero",
-                          "fontWeight": "700"
+                          "fontWeight": "$weight-regular"
                         },
                         {
                           "type": "text",
@@ -1414,7 +1406,7 @@
                           "lineHeight": "$line-height",
                           "fontFamily": "$font-title-italic",
                           "fontSize": "$text-hero",
-                          "fontWeight": "700",
+                          "fontWeight": "$weight-regular",
                           "fontStyle": "italic"
                         }
                       ]
@@ -1561,16 +1553,16 @@
                         },
                         {
                           "type": "frame",
-                          "id": "bpMWe",
+                          "id": "k3QQXx",
                           "name": "Speciality Web",
-                          "alignItems": "end",
+                          "layout": "vertical",
                           "children": [
                             {
                               "type": "text",
-                              "id": "qM9la",
-                              "name": "Speciality Web run",
+                              "id": "gQrZU",
+                              "name": "Speciality line",
                               "fill": "$color-accent",
-                              "content": "Web ",
+                              "content": "Web",
                               "lineHeight": "$line-height",
                               "fontFamily": "$font-title",
                               "fontSize": "$text-2xl",
@@ -1578,8 +1570,8 @@
                             },
                             {
                               "type": "text",
-                              "id": "tvBzR",
-                              "name": "Speciality Web run",
+                              "id": "W5dLK",
+                              "name": "Speciality line",
                               "fill": "$color-accent",
                               "content": "development.",
                               "lineHeight": "$line-height",
@@ -1592,16 +1584,16 @@
                         },
                         {
                           "type": "frame",
-                          "id": "ZaIWt",
+                          "id": "q4xXY",
                           "name": "Speciality Software",
-                          "alignItems": "end",
+                          "layout": "vertical",
                           "children": [
                             {
                               "type": "text",
-                              "id": "HkSRz",
-                              "name": "Speciality Software run",
+                              "id": "aqfnb",
+                              "name": "Speciality line",
                               "fill": "$color-accent",
-                              "content": "Software ",
+                              "content": "Software",
                               "lineHeight": "$line-height",
                               "fontFamily": "$font-title",
                               "fontSize": "$text-2xl",
@@ -1609,8 +1601,8 @@
                             },
                             {
                               "type": "text",
-                              "id": "cOoXS",
-                              "name": "Speciality Software run",
+                              "id": "VkOOU",
+                              "name": "Speciality line",
                               "fill": "$color-accent",
                               "content": "engineering.",
                               "lineHeight": "$line-height",
@@ -1623,14 +1615,14 @@
                         },
                         {
                           "type": "frame",
-                          "id": "Z42oh",
+                          "id": "MWsY1",
                           "name": "Speciality UX/UI",
                           "alignItems": "end",
                           "children": [
                             {
                               "type": "text",
-                              "id": "aeRQz",
-                              "name": "Speciality UX/UI run",
+                              "id": "p10vu",
+                              "name": "Speciality line",
                               "fill": "$color-accent",
                               "content": "UX/UI ",
                               "lineHeight": "$line-height",
@@ -1640,8 +1632,8 @@
                             },
                             {
                               "type": "text",
-                              "id": "E2HRF",
-                              "name": "Speciality UX/UI run",
+                              "id": "f0ARN",
+                              "name": "Speciality line",
                               "fill": "$color-accent",
                               "content": "design.",
                               "lineHeight": "$line-height",
@@ -1661,6 +1653,12 @@
                   "id": "MPMwH",
                   "name": "About row 3",
                   "width": "fill_container",
+                  "padding": [
+                    48,
+                    0,
+                    0,
+                    0
+                  ],
                   "children": [
                     {
                       "type": "text",
@@ -2474,7 +2472,10 @@
               "id": "LiJS9",
               "name": "Footer",
               "width": "fill_container",
-              "padding": 16,
+              "padding": [
+                48,
+                16
+              ],
               "children": [
                 {
                   "type": "text",
@@ -4302,7 +4303,7 @@
     },
     "font-title": {
       "type": "string",
-      "value": "Playfair Display"
+      "value": "TRJN DaVinci"
     },
     "font-body": {
       "type": "string",
@@ -4588,7 +4589,7 @@
     },
     "font-title-italic": {
       "type": "string",
-      "value": "Playfair Display"
+      "value": "TRJN DaVinci"
     },
     "card-pad-x": {
       "type": "number",
@@ -4608,5 +4609,16 @@
       ]
     }
   },
-  "fileToken": "f47251f0-502f-4ad5-9e58-0e2ffe0979d8"
+  "fileToken": "f47251f0-502f-4ad5-9e58-0e2ffe0979d8",
+  "fonts": [
+    {
+      "name": "TRJN DaVinci",
+      "url": "TRJNDaVinci-Italic-fixed.otf",
+      "style": "italic"
+    },
+    {
+      "name": "TRJN DaVinci",
+      "url": "TRJNDaVinci-Regular.woff"
+    }
+  ]
 }
