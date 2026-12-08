@@ -1,0 +1,4624 @@
+{
+  "version": "2.26",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Home",
+      "children": [
+        {
+          "type": "frame",
+          "id": "G9kvt",
+          "x": 0,
+          "y": 0,
+          "name": "Mobile 320",
+          "theme": {
+            "mode": "light",
+            "width": "320"
+          },
+          "clip": true,
+          "width": 320,
+          "fill": "$color-bg",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "qm8JA",
+              "name": "Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": [
+                "$header-pad-top",
+                16,
+                16,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "YgCsd",
+                  "name": "Header top",
+                  "width": "fill_container",
+                  "padding": [
+                    10.7,
+                    0,
+                    16,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "I1Gef",
+                      "name": "Header heading",
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "e2Xc1",
+                          "name": "Header subtitle",
+                          "fill": "$color-text",
+                          "content": "Leire Ordeñana",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title-italic",
+                          "fontSize": "$text-xs",
+                          "fontWeight": "$weight-regular",
+                          "fontStyle": "italic"
+                        },
+                        {
+                          "type": "text",
+                          "id": "rH0xF",
+                          "name": "Header role",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": 200,
+                          "content": "Front-end developer & UI/UX designer",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-xs",
+                          "fontWeight": "$weight-semibold"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "x7QPpi",
+                      "type": "ref",
+                      "ref": "Nh4yA",
+                      "variant": {
+                        "layout": "mobile-closed"
+                      },
+                      "name": "Menu"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sPKMa",
+                  "name": "Header headline",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aAib5",
+                      "name": "Headline line 1",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Z7gg9",
+                          "name": "Headline line 1 run",
+                          "fill": "$color-text",
+                          "content": "I build digital",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title",
+                          "fontSize": "$text-hero",
+                          "fontWeight": "$weight-regular"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rGmXA",
+                      "name": "Headline line 2",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IcqmY",
+                          "name": "Headline line 2 run",
+                          "fill": "$color-text",
+                          "content": "products with",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title",
+                          "fontSize": "$text-hero",
+                          "fontWeight": "$weight-regular"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "l1QVVU",
+                      "name": "Headline line 3",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WqlMy",
+                          "name": "Headline line 3 run",
+                          "fill": "$color-accent",
+                          "content": "intention",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title-italic",
+                          "fontSize": "$text-hero",
+                          "fontWeight": "$weight-regular",
+                          "fontStyle": "italic"
+                        },
+                        {
+                          "type": "text",
+                          "id": "I8w5Q",
+                          "name": "Headline line 3 run",
+                          "fill": "$color-text",
+                          "content": " and ",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title",
+                          "fontSize": "$text-hero",
+                          "fontWeight": "$weight-regular"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zIkUw",
+                          "name": "Headline line 3 run",
+                          "fill": "$color-accent",
+                          "content": "care",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title-italic",
+                          "fontSize": "$text-hero",
+                          "fontWeight": "$weight-regular",
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bFDGK",
+              "name": "About section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": [
+                0,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "I69QF",
+                  "name": "About role",
+                  "fill": "$color-text",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Passionate about crafting user-focused experiences and driving strategy-led creative processes.",
+                  "lineHeight": "$line-height",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$text-l",
+                  "fontWeight": "$weight-light"
+                },
+                {
+                  "type": "text",
+                  "id": "qF5rH",
+                  "name": "About job",
+                  "fill": "$color-text",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Currently working at Kaytek, an innovative startup focused on smart factory solutions.",
+                  "lineHeight": "$line-height",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$text-l",
+                  "fontWeight": "$weight-light"
+                },
+                {
+                  "type": "frame",
+                  "id": "a4L9A",
+                  "name": "About experience",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    "$about-year-top",
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vNufu",
+                      "name": "About title years",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Years of experience",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-l",
+                      "fontWeight": "$weight-light"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wDsDr",
+                      "name": "About years",
+                      "fill": "$color-accent",
+                      "content": "5+",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-2xl",
+                      "fontWeight": "$weight-light"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LHOa1",
+                  "name": "About expertise",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    32,
+                    0,
+                    48,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wAWQT",
+                      "name": "About title specialised",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Specialized in",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-l",
+                      "fontWeight": "$weight-light"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "F09tiC",
+                      "name": "Speciality Web",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "N1GDE",
+                          "name": "Speciality Web run",
+                          "fill": "$color-accent",
+                          "content": "Web ",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title",
+                          "fontSize": "$text-2xl",
+                          "fontWeight": "$weight-regular"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fnd4S",
+                          "name": "Speciality Web run",
+                          "fill": "$color-accent",
+                          "content": "development.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title-italic",
+                          "fontSize": "$text-2xl",
+                          "fontWeight": "$weight-regular",
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NbFCQ",
+                      "name": "Speciality Software",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "P3j1VB",
+                          "name": "Speciality Software run",
+                          "fill": "$color-accent",
+                          "content": "Software ",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title",
+                          "fontSize": "$text-2xl",
+                          "fontWeight": "$weight-regular"
+                        },
+                        {
+                          "type": "text",
+                          "id": "F2lPy",
+                          "name": "Speciality Software run",
+                          "fill": "$color-accent",
+                          "content": "engineering.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title-italic",
+                          "fontSize": "$text-2xl",
+                          "fontWeight": "$weight-regular",
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "icNrA",
+                      "name": "Speciality UX/UI",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ullc8",
+                          "name": "Speciality UX/UI run",
+                          "fill": "$color-accent",
+                          "content": "UX/UI ",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title",
+                          "fontSize": "$text-2xl",
+                          "fontWeight": "$weight-regular"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cD6uH",
+                          "name": "Speciality UX/UI run",
+                          "fill": "$color-accent",
+                          "content": "design.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title-italic",
+                          "fontSize": "$text-2xl",
+                          "fontWeight": "$weight-regular",
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "c2MHRC",
+                  "name": "About context",
+                  "fill": "$color-text",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Versatile and detail-oriented self-taught programmer with prior experience in the architecture, research and design sectors.",
+                  "lineHeight": "$line-height",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$text-l",
+                  "fontWeight": "$weight-light"
+                },
+                {
+                  "type": "text",
+                  "id": "qt0GU",
+                  "name": "About goal",
+                  "fill": "$color-text",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Motivated to work on a team focused on good practices, continuous learning, feedback-driven culture and transparency.",
+                  "lineHeight": "$line-height",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$text-l",
+                  "fontWeight": "$weight-light"
+                },
+                {
+                  "type": "frame",
+                  "id": "ZATT6",
+                  "name": "Socials",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    24,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "id": "ODj60",
+                      "type": "ref",
+                      "ref": "dRby4",
+                      "name": "Social LinkedIn",
+                      "width": "fill_container",
+                      "descendants": {
+                        "ud5dU": {
+                          "content": "LinkedIn"
+                        }
+                      }
+                    },
+                    {
+                      "id": "WHPph",
+                      "type": "ref",
+                      "ref": "dRby4",
+                      "name": "Social Github",
+                      "width": "fill_container",
+                      "descendants": {
+                        "ud5dU": {
+                          "content": "Github"
+                        }
+                      }
+                    },
+                    {
+                      "id": "uVZwD",
+                      "type": "ref",
+                      "ref": "dRby4",
+                      "name": "Social Behance",
+                      "width": "fill_container",
+                      "descendants": {
+                        "ud5dU": {
+                          "content": "Behance"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ANzQg",
+                      "name": "Photo row",
+                      "width": "fill_container",
+                      "padding": [
+                        24,
+                        0,
+                        0,
+                        0
+                      ],
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "fwJUT",
+                          "name": "Photo",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../src/assets/images/leire.jpg",
+                            "mode": "cover"
+                          },
+                          "width": 144,
+                          "height": 95
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wog9q",
+              "name": "Experience section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": [
+                48,
+                16,
+                0,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vUtLU",
+                  "name": "Experience list",
+                  "width": "fill_container",
+                  "stroke": "$color-border",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ayKrs",
+                      "name": "BaseCard 1",
+                      "width": "fill_container",
+                      "stroke": "$color-border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "layout": "vertical",
+                      "padding": [
+                        32,
+                        "$card-pad-x",
+                        40,
+                        "$card-pad-x"
+                      ],
+                      "children": [
+                        {
+                          "id": "k3ZM3k",
+                          "type": "ref",
+                          "ref": "w6ou3",
+                          "variant": {
+                            "layout": "mobile",
+                            "company": "link"
+                          },
+                          "name": "ExperienceCard 1",
+                          "width": "fill_container",
+                          "descendants": {
+                            "Q1O6e7": {
+                              "content": "01"
+                            },
+                            "bQZNj": {
+                              "content": "Software developer & UX/UI designer"
+                            },
+                            "PuFBA": {
+                              "content": "2024 - currently"
+                            },
+                            "y56vMe": {
+                              "content": "at"
+                            },
+                            "HVcCO/VtxZ8": {
+                              "content": "Kaytek",
+                              "fontSize": "$text-m"
+                            },
+                            "ErHyQ": {
+                              "type": "frame",
+                              "id": "Bn4Ai",
+                              "name": "Card projects",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$project-gap",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "w7t4E",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Design and development of new functionalities for the company's software platform focused on digitalising processes and organizations of the industrial sector.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ki95b",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Analyze and enhance the platform's UX/UI design by identifying areas for improvement, ensuring design consistency, and proposing solutions to optimize user experience and accessibility.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                }
+                              ]
+                            },
+                            "pOWwe": {
+                              "type": "frame",
+                              "id": "VSjuv",
+                              "name": "Card tags",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$tags-gap",
+                              "padding": [
+                                "$tags-top",
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "x8UOi",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "G8h3w",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Vue.js",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Vue.js"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "f889De",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Vuetify",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Vuetify"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "sfpMv",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag JavaScript",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "JavaScript"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "B9BVS",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "PtOiA",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag CSS",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "CSS"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "ZycaU",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Cypress",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Cypress"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "l9oXUI",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag UI/UX Design",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "UI/UX Design"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "e8MAc",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "h5xyn",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Figma",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Figma"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MjHUB",
+                      "name": "BaseCard 2",
+                      "width": "fill_container",
+                      "stroke": "$color-border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "layout": "vertical",
+                      "padding": [
+                        32,
+                        "$card-pad-x",
+                        40,
+                        "$card-pad-x"
+                      ],
+                      "children": [
+                        {
+                          "id": "L4rFM2",
+                          "type": "ref",
+                          "ref": "w6ou3",
+                          "variant": {
+                            "layout": "mobile",
+                            "company": "link"
+                          },
+                          "name": "ExperienceCard 2",
+                          "width": "fill_container",
+                          "descendants": {
+                            "Q1O6e7": {
+                              "content": "02"
+                            },
+                            "bQZNj": {
+                              "content": "Full-stack developer"
+                            },
+                            "PuFBA": {
+                              "content": "2021 - 2024"
+                            },
+                            "y56vMe": {
+                              "content": "at"
+                            },
+                            "HVcCO/VtxZ8": {
+                              "content": "Zorraquino",
+                              "fontSize": "$text-m"
+                            },
+                            "ErHyQ": {
+                              "type": "frame",
+                              "id": "w3RoG",
+                              "name": "Card projects",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$project-gap",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "utYpM",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Websites development, business logic and leads management for a banking sector client, working hand in hand with design and marketing with focus on UX and conversion.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "pe2Ry",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "New design system development for a telecommunications business group, creating components and contributing to improve brand consistency and project scalability.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "WlsRe",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Hybrid mobile app development focused on smart boilers, including new functionalities and improving usability.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                }
+                              ]
+                            },
+                            "pOWwe": {
+                              "type": "frame",
+                              "id": "gCQcr",
+                              "name": "Card tags",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$tags-gap",
+                              "padding": [
+                                "$tags-top",
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "J8t6JT",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "HanTG",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Vue.js",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Vue.js"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "ARVWo",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag SASS",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "SASS"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "Z1XkV",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag JavaScript",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "JavaScript"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "NdZBi",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "h1Agi",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag PHP",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "PHP"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "AqRrM",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag MySQL",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "MySQL"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "P9CWq",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag CSS",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "CSS"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nK4d2",
+                      "name": "BaseCard 3",
+                      "width": "fill_container",
+                      "stroke": "$color-border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "layout": "vertical",
+                      "padding": [
+                        32,
+                        "$card-pad-x",
+                        40,
+                        "$card-pad-x"
+                      ],
+                      "children": [
+                        {
+                          "id": "paeNK",
+                          "type": "ref",
+                          "ref": "w6ou3",
+                          "variant": {
+                            "layout": "mobile",
+                            "company": "plain"
+                          },
+                          "name": "ExperienceCard 3",
+                          "width": "fill_container",
+                          "descendants": {
+                            "XlDKE": {
+                              "content": "03"
+                            },
+                            "JwEV7": {
+                              "content": "Graphic & web designer"
+                            },
+                            "Yc4RK": {
+                              "content": "2018 - 2020"
+                            },
+                            "bQvA5": {
+                              "content": "as"
+                            },
+                            "p65gw": {
+                              "content": "Freelance"
+                            },
+                            "MnXpx": {
+                              "type": "frame",
+                              "id": "ygV3n",
+                              "name": "Card projects",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$project-gap",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ThMDy",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Collaborating with a freelance designer in branding, web and brand creation processes.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                }
+                              ]
+                            },
+                            "LrCko": {
+                              "type": "frame",
+                              "id": "c3YxH",
+                              "name": "Card tags",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$tags-gap",
+                              "padding": [
+                                "$tags-top",
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "RzOuY",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "CzRMy",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Wordpress",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Wordpress"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "s6ADZ",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag CSS",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "CSS"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "Cy99t",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag HTML",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "HTML"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "BK4t2",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "N5IEE",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Photoshop",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Photoshop"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "KvDe6",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag UX/UI Design",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "UX/UI Design"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "bIox7",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "LgbWQ",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Graphic Design",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Graphic Design"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SXI7S",
+                      "name": "BaseCard 4",
+                      "width": "fill_container",
+                      "stroke": "$color-border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "layout": "vertical",
+                      "padding": [
+                        32,
+                        "$card-pad-x",
+                        40,
+                        "$card-pad-x"
+                      ],
+                      "children": [
+                        {
+                          "id": "uZAZO",
+                          "type": "ref",
+                          "ref": "w6ou3",
+                          "variant": {
+                            "layout": "mobile",
+                            "company": "plain"
+                          },
+                          "name": "ExperienceCard 4",
+                          "width": "fill_container",
+                          "descendants": {
+                            "XlDKE": {
+                              "content": "04"
+                            },
+                            "JwEV7": {
+                              "content": "Technical architect"
+                            },
+                            "Yc4RK": {
+                              "content": "2014 - 2019"
+                            },
+                            "bQvA5": {
+                              "content": "at"
+                            },
+                            "p65gw": {
+                              "content": "ATPO, Mendieta, EKIS"
+                            },
+                            "MnXpx": {
+                              "type": "frame",
+                              "id": "wCIeo",
+                              "name": "Card projects",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$project-gap",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xql88",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "I took part in interior design, rehabilitation, restoration and heritage research projects.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                }
+                              ]
+                            },
+                            "LrCko": {
+                              "type": "frame",
+                              "id": "B62Sx",
+                              "name": "Card tags",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$tags-gap",
+                              "padding": [
+                                "$tags-top",
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "mV391",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "VqS9E",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Interior Design",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Interior Design"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "n31Noe",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag SketchUp",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "SketchUp"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "oR3WD",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "F5kfU",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Project planning",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Project planning"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IpBj3",
+              "name": "Footer",
+              "width": "fill_container",
+              "padding": [
+                40,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ki8w1",
+                  "name": "Footer text",
+                  "fill": "$color-text",
+                  "content": "🤘🏼 Getxo, Bilbao area",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$text-l",
+                  "fontWeight": "$weight-light"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "obSZS",
+          "x": 440,
+          "y": 0,
+          "name": "Desktop 1180",
+          "theme": {
+            "mode": "light",
+            "width": "1180"
+          },
+          "clip": true,
+          "width": 1180,
+          "fill": "$color-bg",
+          "layout": "vertical",
+          "padding": "$page-pad",
+          "children": [
+            {
+              "type": "frame",
+              "id": "xnyIB",
+              "name": "Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": [
+                "$header-pad-top",
+                16,
+                16,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "WTmWN",
+                  "name": "Header top",
+                  "width": "fill_container",
+                  "padding": [
+                    11.9,
+                    0,
+                    16,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NlXmd",
+                      "name": "Header heading",
+                      "layout": "vertical",
+                      "gap": 26.5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ycLo5",
+                          "name": "Header subtitle",
+                          "fill": "$color-text",
+                          "content": "Leire Ordeñana",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title-italic",
+                          "fontSize": "$text-xs",
+                          "fontWeight": "$weight-regular",
+                          "fontStyle": "italic"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wZX8T",
+                          "name": "Header role",
+                          "fill": "$color-text",
+                          "content": "Front-end developer & UI/UX designer",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-xs",
+                          "fontWeight": "$weight-semibold"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "L59KA",
+                      "type": "ref",
+                      "ref": "Nh4yA",
+                      "variant": {
+                        "layout": "desktop"
+                      },
+                      "name": "Menu"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZZnml",
+                  "name": "Header headline",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "u0oJuY",
+                      "name": "Headline line 1",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "idAzk",
+                          "name": "Headline line 1 run",
+                          "fill": "$color-text",
+                          "content": "I build digital products with",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title",
+                          "fontSize": "$text-hero",
+                          "fontWeight": "$weight-regular"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FKrtD",
+                      "name": "Headline line 2",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "soJbQ",
+                          "name": "Headline line 2 run",
+                          "fill": "$color-accent",
+                          "content": "intention",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title-italic",
+                          "fontSize": "$text-hero",
+                          "fontWeight": "$weight-regular",
+                          "fontStyle": "italic"
+                        },
+                        {
+                          "type": "text",
+                          "id": "M9bzn",
+                          "name": "Headline line 2 run",
+                          "fill": "$color-text",
+                          "content": " and ",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title",
+                          "fontSize": "$text-hero",
+                          "fontWeight": "$weight-regular"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Idm8j",
+                          "name": "Headline line 2 run",
+                          "fill": "$color-accent",
+                          "content": "care",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-title-italic",
+                          "fontSize": "$text-hero",
+                          "fontWeight": "$weight-regular",
+                          "fontStyle": "italic"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "e2Jopm",
+              "name": "About section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": [
+                0,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Jdiwe",
+                  "name": "About row 1",
+                  "width": "fill_container",
+                  "padding": [
+                    48,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pMZYI",
+                      "name": "About role",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": 526,
+                      "content": "Passionate about crafting user-focused experiences and driving strategy-led creative processes.",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-l",
+                      "fontWeight": "$weight-light"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LTRCX",
+                      "name": "Col gap",
+                      "width": 87,
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "ut1ww",
+                      "name": "About job",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": 438,
+                      "content": "Currently working at Kaytek, an innovative startup focused on smart factory solutions.",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-l",
+                      "fontWeight": "$weight-light"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qHRQp",
+                  "name": "About row 2",
+                  "width": "fill_container",
+                  "padding": [
+                    48,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Fvbbv",
+                      "name": "About experience",
+                      "width": 263,
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "v96My",
+                          "name": "About title years",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Years of experience",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        },
+                        {
+                          "type": "text",
+                          "id": "O5W0z",
+                          "name": "About years",
+                          "fill": "$color-accent",
+                          "content": "5+",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-2xl",
+                          "fontWeight": "$weight-light"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kWXkk",
+                      "name": "Col gap",
+                      "width": 88,
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Zwd3Q",
+                      "name": "About expertise",
+                      "width": 614,
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        0,
+                        48,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XfOqn",
+                          "name": "About title specialised",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Specialized in",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k3QQXx",
+                          "name": "Speciality Web",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gQrZU",
+                              "name": "Speciality line",
+                              "fill": "$color-accent",
+                              "content": "Web",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title",
+                              "fontSize": "$text-2xl",
+                              "fontWeight": "$weight-regular"
+                            },
+                            {
+                              "type": "text",
+                              "id": "W5dLK",
+                              "name": "Speciality line",
+                              "fill": "$color-accent",
+                              "content": "development.",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title-italic",
+                              "fontSize": "$text-2xl",
+                              "fontWeight": "$weight-regular",
+                              "fontStyle": "italic"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q4xXY",
+                          "name": "Speciality Software",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aqfnb",
+                              "name": "Speciality line",
+                              "fill": "$color-accent",
+                              "content": "Software",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title",
+                              "fontSize": "$text-2xl",
+                              "fontWeight": "$weight-regular"
+                            },
+                            {
+                              "type": "text",
+                              "id": "VkOOU",
+                              "name": "Speciality line",
+                              "fill": "$color-accent",
+                              "content": "engineering.",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title-italic",
+                              "fontSize": "$text-2xl",
+                              "fontWeight": "$weight-regular",
+                              "fontStyle": "italic"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MWsY1",
+                          "name": "Speciality UX/UI",
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "p10vu",
+                              "name": "Speciality line",
+                              "fill": "$color-accent",
+                              "content": "UX/UI ",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title",
+                              "fontSize": "$text-2xl",
+                              "fontWeight": "$weight-regular"
+                            },
+                            {
+                              "type": "text",
+                              "id": "f0ARN",
+                              "name": "Speciality line",
+                              "fill": "$color-accent",
+                              "content": "design.",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title-italic",
+                              "fontSize": "$text-2xl",
+                              "fontWeight": "$weight-regular",
+                              "fontStyle": "italic"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MPMwH",
+                  "name": "About row 3",
+                  "width": "fill_container",
+                  "padding": [
+                    48,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ja0Tz",
+                      "name": "About context",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": 526,
+                      "content": "Versatile and detail-oriented self-taught programmer with prior experience in the architecture, research and design sectors.",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-l",
+                      "fontWeight": "$weight-light"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "v91xbG",
+                      "name": "Col gap",
+                      "width": 87,
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "gQIRV",
+                      "name": "About goal",
+                      "fill": "$color-text",
+                      "textGrowth": "fixed-width",
+                      "width": 438,
+                      "content": "Motivated to work on a team focused on good practices, continuous learning, feedback-driven culture and transparency.",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-l",
+                      "fontWeight": "$weight-light"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XktHD",
+                  "name": "Socials",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    24,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "id": "xhGsm",
+                      "type": "ref",
+                      "ref": "dRby4",
+                      "name": "Social LinkedIn",
+                      "width": "fill_container",
+                      "descendants": {
+                        "ud5dU": {
+                          "content": "LinkedIn"
+                        }
+                      }
+                    },
+                    {
+                      "id": "sgmsK",
+                      "type": "ref",
+                      "ref": "dRby4",
+                      "name": "Social Github",
+                      "width": "fill_container",
+                      "descendants": {
+                        "ud5dU": {
+                          "content": "Github"
+                        }
+                      }
+                    },
+                    {
+                      "id": "St26n",
+                      "type": "ref",
+                      "ref": "dRby4",
+                      "name": "Social Behance",
+                      "width": "fill_container",
+                      "descendants": {
+                        "ud5dU": {
+                          "content": "Behance"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eynrE",
+                      "name": "Photo row",
+                      "width": "fill_container",
+                      "padding": [
+                        24,
+                        0,
+                        0,
+                        0
+                      ],
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "ioKno",
+                          "name": "Photo",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../src/assets/images/leire.jpg",
+                            "mode": "cover"
+                          },
+                          "width": 526,
+                          "height": 348
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "K3Ykd",
+              "name": "Experience section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": [
+                48,
+                16,
+                0,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bvyqA",
+                  "name": "Experience list",
+                  "width": "fill_container",
+                  "stroke": "$color-border",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Trsex",
+                      "name": "BaseCard 1",
+                      "width": "fill_container",
+                      "stroke": "$color-border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "layout": "vertical",
+                      "padding": [
+                        32,
+                        "$card-pad-x",
+                        40,
+                        "$card-pad-x"
+                      ],
+                      "children": [
+                        {
+                          "id": "hnjNe",
+                          "type": "ref",
+                          "ref": "w6ou3",
+                          "variant": {
+                            "layout": "desktop",
+                            "company": "link"
+                          },
+                          "name": "ExperienceCard 1",
+                          "width": "fill_container",
+                          "descendants": {
+                            "YKujD": {
+                              "content": "01"
+                            },
+                            "m49ag": {
+                              "content": "Software developer & UX/UI designer"
+                            },
+                            "gmZMM": {
+                              "content": "2024 - currently"
+                            },
+                            "yDagA": {
+                              "content": "at"
+                            },
+                            "S8QtG/VtxZ8": {
+                              "content": "Kaytek",
+                              "fontSize": "$text-m"
+                            },
+                            "Mwn3b": {
+                              "type": "frame",
+                              "id": "P6A5m",
+                              "name": "Card projects",
+                              "width": 736,
+                              "layout": "vertical",
+                              "gap": "$project-gap",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "wTwsb",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Design and development of new functionalities for the company's software platform focused on digitalising processes and organizations of the industrial sector.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Zbelm",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Analyze and enhance the platform's UX/UI design by identifying areas for improvement, ensuring design consistency, and proposing solutions to optimize user experience and accessibility.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                }
+                              ]
+                            },
+                            "dEvAe": {
+                              "type": "frame",
+                              "id": "v4KPR",
+                              "name": "Card tags",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$tags-gap",
+                              "padding": [
+                                "$tags-top",
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "VPKCF",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "dhRKp",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Vue.js",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Vue.js"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "l2nGgv",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Vuetify",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Vuetify"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "q4yax",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag JavaScript",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "JavaScript"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "g66jz",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag CSS",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "CSS"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "x2LcXM",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Cypress",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Cypress"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "eU6R6",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag UI/UX Design",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "UI/UX Design"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "E3fDA",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Figma",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Figma"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AsDRT",
+                      "name": "BaseCard 2",
+                      "width": "fill_container",
+                      "stroke": "$color-border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "layout": "vertical",
+                      "padding": [
+                        32,
+                        "$card-pad-x",
+                        40,
+                        "$card-pad-x"
+                      ],
+                      "children": [
+                        {
+                          "id": "uvi1C",
+                          "type": "ref",
+                          "ref": "w6ou3",
+                          "variant": {
+                            "layout": "desktop",
+                            "company": "link"
+                          },
+                          "name": "ExperienceCard 2",
+                          "width": "fill_container",
+                          "descendants": {
+                            "YKujD": {
+                              "content": "02"
+                            },
+                            "m49ag": {
+                              "content": "Full-stack developer"
+                            },
+                            "gmZMM": {
+                              "content": "2021 - 2024"
+                            },
+                            "yDagA": {
+                              "content": "at"
+                            },
+                            "S8QtG/VtxZ8": {
+                              "content": "Zorraquino",
+                              "fontSize": "$text-m"
+                            },
+                            "Mwn3b": {
+                              "type": "frame",
+                              "id": "Nbif0",
+                              "name": "Card projects",
+                              "width": 736,
+                              "layout": "vertical",
+                              "gap": "$project-gap",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Ncbho",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Websites development, business logic and leads management for a banking sector client, working hand in hand with design and marketing with focus on UX and conversion.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "J7fCE",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "New design system development for a telecommunications business group, creating components and contributing to improve brand consistency and project scalability.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "hBvxV",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Hybrid mobile app development focused on smart boilers, including new functionalities and improving usability.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                }
+                              ]
+                            },
+                            "dEvAe": {
+                              "type": "frame",
+                              "id": "jthdB",
+                              "name": "Card tags",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$tags-gap",
+                              "padding": [
+                                "$tags-top",
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "CgemM",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "DdBrt",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Vue.js",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Vue.js"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "pcyhl",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag SASS",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "SASS"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "trg9t",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag JavaScript",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "JavaScript"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "JFSej",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag PHP",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "PHP"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "I333Gm",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag MySQL",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "MySQL"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "joPxY",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag CSS",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "CSS"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "m2eG0",
+                      "name": "BaseCard 3",
+                      "width": "fill_container",
+                      "stroke": "$color-border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "layout": "vertical",
+                      "padding": [
+                        32,
+                        "$card-pad-x",
+                        40,
+                        "$card-pad-x"
+                      ],
+                      "children": [
+                        {
+                          "id": "Y7H6Rm",
+                          "type": "ref",
+                          "ref": "w6ou3",
+                          "variant": {
+                            "layout": "desktop",
+                            "company": "plain"
+                          },
+                          "name": "ExperienceCard 3",
+                          "width": "fill_container",
+                          "descendants": {
+                            "G2AFcn": {
+                              "content": "03"
+                            },
+                            "B2AAI4": {
+                              "content": "Graphic & web designer"
+                            },
+                            "A5JwRn": {
+                              "content": "2018 - 2020"
+                            },
+                            "TxIa2": {
+                              "content": "as"
+                            },
+                            "gek47": {
+                              "content": "Freelance"
+                            },
+                            "jHjmO": {
+                              "type": "frame",
+                              "id": "iuobm",
+                              "name": "Card projects",
+                              "width": 736,
+                              "layout": "vertical",
+                              "gap": "$project-gap",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "K8njLP",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Collaborating with a freelance designer in branding, web and brand creation processes.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                }
+                              ]
+                            },
+                            "w9VLq": {
+                              "type": "frame",
+                              "id": "rj3Pb",
+                              "name": "Card tags",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$tags-gap",
+                              "padding": [
+                                "$tags-top",
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "aqgkN",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "stSMh",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Wordpress",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Wordpress"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "CgGDa",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag CSS",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "CSS"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "ti7pG",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag HTML",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "HTML"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "L8eRN",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Photoshop",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Photoshop"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "Cgr1Z",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag UX/UI Design",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "UX/UI Design"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "EgQtL",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Graphic Design",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Graphic Design"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Y6hNn",
+                      "name": "BaseCard 4",
+                      "width": "fill_container",
+                      "stroke": "$color-border",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "layout": "vertical",
+                      "padding": [
+                        32,
+                        "$card-pad-x",
+                        40,
+                        "$card-pad-x"
+                      ],
+                      "children": [
+                        {
+                          "id": "SLqEV",
+                          "type": "ref",
+                          "ref": "w6ou3",
+                          "variant": {
+                            "layout": "desktop",
+                            "company": "plain"
+                          },
+                          "name": "ExperienceCard 4",
+                          "width": "fill_container",
+                          "descendants": {
+                            "G2AFcn": {
+                              "content": "04"
+                            },
+                            "B2AAI4": {
+                              "content": "Technical architect"
+                            },
+                            "A5JwRn": {
+                              "content": "2014 - 2019"
+                            },
+                            "TxIa2": {
+                              "content": "at"
+                            },
+                            "gek47": {
+                              "content": "ATPO, Mendieta, EKIS"
+                            },
+                            "jHjmO": {
+                              "type": "frame",
+                              "id": "h5tJPn",
+                              "name": "Card projects",
+                              "width": 736,
+                              "layout": "vertical",
+                              "gap": "$project-gap",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "x9ChK2",
+                                  "name": "Project text",
+                                  "fill": "$color-text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "I took part in interior design, rehabilitation, restoration and heritage research projects.",
+                                  "lineHeight": "$line-height",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": "$text-l",
+                                  "fontWeight": "$weight-light"
+                                }
+                              ]
+                            },
+                            "w9VLq": {
+                              "type": "frame",
+                              "id": "UxUkd",
+                              "name": "Card tags",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$tags-gap",
+                              "padding": [
+                                "$tags-top",
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "a8bC0",
+                                  "name": "Tags row",
+                                  "gap": "$tags-gap",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "KUyUI",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Interior Design",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Interior Design"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "WPz4w",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag SketchUp",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "SketchUp"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "Ko0ba",
+                                      "type": "ref",
+                                      "ref": "IgfJW",
+                                      "name": "Tag Project planning",
+                                      "descendants": {
+                                        "KCKla": {
+                                          "content": "Project planning"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "LiJS9",
+              "name": "Footer",
+              "width": "fill_container",
+              "padding": [
+                48,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "s6tMV6",
+                  "name": "Footer text",
+                  "fill": "$color-text",
+                  "content": "🤘🏼 Getxo, Bilbao area",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$text-l",
+                  "fontWeight": "$weight-light"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "TP1AX",
+      "name": "Tokens",
+      "children": [
+        {
+          "type": "frame",
+          "id": "m6HN1Q",
+          "x": 0,
+          "y": 0,
+          "name": "Token check",
+          "gap": 24,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "L2dO8",
+              "name": "Theme light",
+              "theme": {
+                "mode": "light"
+              },
+              "width": 360,
+              "fill": "$color-bg",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B85UT",
+                  "name": "text row",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "c9mLZt",
+                      "name": "text swatch",
+                      "fill": "$color-text",
+                      "width": 32,
+                      "height": 32
+                    },
+                    {
+                      "type": "text",
+                      "id": "o8ISjp",
+                      "name": "text label",
+                      "fill": "$color-text",
+                      "content": "color-text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gZYYc",
+                  "name": "link row",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "DFSPF",
+                      "name": "link swatch",
+                      "fill": "$color-link",
+                      "width": 32,
+                      "height": 32
+                    },
+                    {
+                      "type": "text",
+                      "id": "a8tpq",
+                      "name": "link label",
+                      "fill": "$color-link",
+                      "content": "color-link",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "n6LUfE",
+                  "name": "accent row",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "HqdmY",
+                      "name": "accent swatch",
+                      "fill": "$color-accent",
+                      "width": 32,
+                      "height": 32
+                    },
+                    {
+                      "type": "text",
+                      "id": "wqeUY",
+                      "name": "accent label",
+                      "fill": "$color-accent",
+                      "content": "color-accent",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DWpb8",
+                  "name": "border row",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "Pdsg8",
+                      "name": "border swatch",
+                      "fill": "$color-border",
+                      "width": 32,
+                      "height": 32
+                    },
+                    {
+                      "type": "text",
+                      "id": "M7QMN",
+                      "name": "border label",
+                      "fill": "$color-border",
+                      "content": "color-border",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "X32sN",
+                  "name": "Title sample",
+                  "fill": "$color-text",
+                  "content": "Leire Ordeñana",
+                  "fontFamily": "$font-title",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "hZj5g",
+                  "name": "Title italic sample",
+                  "fill": "$color-accent",
+                  "content": "intention and care",
+                  "fontFamily": "$font-title-italic",
+                  "fontSize": 32,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RvUmL",
+              "name": "Theme dark",
+              "theme": {
+                "mode": "dark"
+              },
+              "width": 360,
+              "fill": "$color-bg",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "p5UME3",
+                  "name": "text row",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "LqB6P",
+                      "name": "text swatch",
+                      "fill": "$color-text",
+                      "width": 32,
+                      "height": 32
+                    },
+                    {
+                      "type": "text",
+                      "id": "l7uhd",
+                      "name": "text label",
+                      "fill": "$color-text",
+                      "content": "color-text",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ThBOw",
+                  "name": "link row",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "N68hPf",
+                      "name": "link swatch",
+                      "fill": "$color-link",
+                      "width": 32,
+                      "height": 32
+                    },
+                    {
+                      "type": "text",
+                      "id": "oxn7Y",
+                      "name": "link label",
+                      "fill": "$color-link",
+                      "content": "color-link",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CitfV",
+                  "name": "accent row",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "O4bYP",
+                      "name": "accent swatch",
+                      "fill": "$color-accent",
+                      "width": 32,
+                      "height": 32
+                    },
+                    {
+                      "type": "text",
+                      "id": "cxdpy",
+                      "name": "accent label",
+                      "fill": "$color-accent",
+                      "content": "color-accent",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h03hK",
+                  "name": "border row",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "a3L9RJ",
+                      "name": "border swatch",
+                      "fill": "$color-border",
+                      "width": 32,
+                      "height": 32
+                    },
+                    {
+                      "type": "text",
+                      "id": "DAvq1",
+                      "name": "border label",
+                      "fill": "$color-border",
+                      "content": "color-border",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "SUnhH",
+                  "name": "Title sample",
+                  "fill": "$color-text",
+                  "content": "Leire Ordeñana",
+                  "fontFamily": "$font-title",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "AnW3D",
+                  "name": "Title italic sample",
+                  "fill": "$color-accent",
+                  "content": "intention and care",
+                  "fontFamily": "$font-title-italic",
+                  "fontSize": 32,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "IHOBO",
+      "name": "Components",
+      "children": [
+        {
+          "type": "frame",
+          "id": "fm4u4",
+          "x": 0,
+          "y": 0,
+          "name": "Components board",
+          "fill": "$color-bg",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": 48,
+          "children": [
+            {
+              "type": "frame",
+              "id": "IgfJW",
+              "name": "Tag",
+              "reusable": true,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KCKla",
+                  "name": "Tag text",
+                  "fill": "$color-text",
+                  "content": "Vue.js",
+                  "lineHeight": "$line-height",
+                  "fontFamily": "$font-title-italic",
+                  "fontSize": "$text-s",
+                  "fontWeight": "$weight-regular",
+                  "fontStyle": "italic"
+                }
+              ]
+            },
+            {
+              "type": "variants",
+              "id": "cdNMv",
+              "name": "Link",
+              "reusable": {
+                "kind": [
+                  "inline",
+                  "menu"
+                ],
+                "state": [
+                  "default",
+                  "hover"
+                ]
+              },
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ixxrv",
+                  "name": "Link inline default",
+                  "reusable": {
+                    "kind": "inline",
+                    "state": "default"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VtxZ8",
+                      "name": "Link label",
+                      "fill": "$color-link",
+                      "content": "Kaytek",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-l",
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "agzfB",
+                  "name": "Link inline hover",
+                  "reusable": {
+                    "kind": "inline",
+                    "state": "hover"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FQ7kE",
+                      "name": "Link label",
+                      "fill": "$color-link",
+                      "content": "Kaytek",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-l",
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JRqS1",
+                  "name": "Link menu default",
+                  "reusable": {
+                    "kind": "menu",
+                    "state": "default"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pmG3g",
+                      "name": "Link label",
+                      "fill": "$color-link",
+                      "content": "About",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-xs",
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kGCpY",
+                  "name": "Link menu hover",
+                  "reusable": {
+                    "kind": "menu",
+                    "state": "hover"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wGk0P",
+                      "name": "Link label",
+                      "fill": "$color-link",
+                      "content": "About",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$text-xs",
+                      "fontWeight": "$weight-regular"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "variants",
+              "id": "Cx55g",
+              "name": "ThemeToggler",
+              "reusable": {
+                "mode": [
+                  "light",
+                  "dark"
+                ]
+              },
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Y3ayJ",
+                  "name": "ThemeToggler light",
+                  "reusable": {
+                    "mode": "light"
+                  },
+                  "width": 28,
+                  "height": 28,
+                  "cornerRadius": "$radius-toggle",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "ka8CX",
+                      "name": "Toggle icon",
+                      "width": 24,
+                      "height": 24,
+                      "icon": "sun",
+                      "library": "lucide",
+                      "fill": "$color-text"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "B8tpc",
+                  "name": "ThemeToggler dark",
+                  "reusable": {
+                    "mode": "dark"
+                  },
+                  "width": 28,
+                  "height": 28,
+                  "cornerRadius": "$radius-toggle",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "qCg8K",
+                      "name": "Toggle icon",
+                      "width": 24,
+                      "height": 24,
+                      "icon": "moon",
+                      "library": "lucide",
+                      "fill": "$color-text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dRby4",
+              "name": "SocialsNav item",
+              "reusable": true,
+              "width": 400,
+              "stroke": "$color-link",
+              "strokeWidth": {
+                "bottom": 2
+              },
+              "padding": "$space-xxs",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ud5dU",
+                  "name": "Social label",
+                  "fill": "$color-link",
+                  "content": "LinkedIn",
+                  "lineHeight": "$line-height",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$text-l",
+                  "fontWeight": "$weight-regular"
+                },
+                {
+                  "type": "icon",
+                  "id": "T3Mlq",
+                  "name": "Arrow icon",
+                  "width": 48,
+                  "height": 48,
+                  "icon": "arrow-up-right",
+                  "library": "lucide",
+                  "fill": "$color-link"
+                }
+              ]
+            },
+            {
+              "type": "variants",
+              "id": "Nh4yA",
+              "name": "Menu",
+              "reusable": {
+                "layout": [
+                  "desktop",
+                  "mobile-closed",
+                  "mobile-open"
+                ]
+              },
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "p1waSw",
+                  "name": "Menu desktop",
+                  "reusable": {
+                    "layout": "desktop"
+                  },
+                  "gap": 48,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "w12Ki",
+                      "name": "Menu list",
+                      "gap": 24,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "X3zUr",
+                          "type": "ref",
+                          "ref": "cdNMv",
+                          "variant": {
+                            "kind": "menu",
+                            "state": "default"
+                          },
+                          "name": "Link About",
+                          "descendants": {
+                            "pmG3g": {
+                              "content": "About"
+                            }
+                          }
+                        },
+                        {
+                          "id": "w10Rb0",
+                          "type": "ref",
+                          "ref": "cdNMv",
+                          "variant": {
+                            "kind": "menu",
+                            "state": "default"
+                          },
+                          "name": "Link Socials",
+                          "descendants": {
+                            "pmG3g": {
+                              "content": "Socials"
+                            }
+                          }
+                        },
+                        {
+                          "id": "qSDFu",
+                          "type": "ref",
+                          "ref": "cdNMv",
+                          "variant": {
+                            "kind": "menu",
+                            "state": "default"
+                          },
+                          "name": "Link Experience",
+                          "descendants": {
+                            "pmG3g": {
+                              "content": "Experience"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sHiWQ",
+                      "type": "ref",
+                      "ref": "Cx55g",
+                      "name": "Theme toggle"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e2VFw",
+                  "name": "Menu mobile closed",
+                  "reusable": {
+                    "layout": "mobile-closed"
+                  },
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "ATM5U",
+                      "type": "ref",
+                      "ref": "Cx55g",
+                      "name": "Theme toggle"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xwBMN",
+                      "name": "Menu toggle",
+                      "width": 28,
+                      "height": 28,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "B3RUc",
+                          "name": "Menu bar",
+                          "fill": "$color-text",
+                          "width": "fill_container",
+                          "height": 2
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "qATMU",
+                          "name": "Menu bar",
+                          "fill": "$color-text",
+                          "width": "fill_container",
+                          "height": 2
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "B55avi",
+                          "name": "Menu bar",
+                          "fill": "$color-text",
+                          "width": "fill_container",
+                          "height": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "oMkOB",
+                  "name": "Menu mobile open",
+                  "reusable": {
+                    "layout": "mobile-open"
+                  },
+                  "width": 320,
+                  "height": 568,
+                  "fill": "$color-bg",
+                  "stroke": "$color-border",
+                  "strokeWidth": 1,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZTNBG",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Menu list",
+                      "width": 320,
+                      "height": 568,
+                      "layout": "vertical",
+                      "gap": 32,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "e0SxTf",
+                          "type": "ref",
+                          "ref": "cdNMv",
+                          "variant": {
+                            "kind": "menu",
+                            "state": "default"
+                          },
+                          "name": "Link About",
+                          "descendants": {
+                            "pmG3g": {
+                              "content": "About",
+                              "fontSize": 32
+                            }
+                          }
+                        },
+                        {
+                          "id": "p2ozCB",
+                          "type": "ref",
+                          "ref": "cdNMv",
+                          "variant": {
+                            "kind": "menu",
+                            "state": "default"
+                          },
+                          "name": "Link Socials",
+                          "descendants": {
+                            "pmG3g": {
+                              "content": "Socials",
+                              "fontSize": 32
+                            }
+                          }
+                        },
+                        {
+                          "id": "nbO6G",
+                          "type": "ref",
+                          "ref": "cdNMv",
+                          "variant": {
+                            "kind": "menu",
+                            "state": "default"
+                          },
+                          "name": "Link Experience",
+                          "descendants": {
+                            "pmG3g": {
+                              "content": "Experience",
+                              "fontSize": 32
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uQAZV",
+                      "x": 276,
+                      "y": 48,
+                      "name": "Toggle bar",
+                      "gap": 24,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Ol2LV",
+                          "name": "Menu toggle",
+                          "width": 28,
+                          "height": 28,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "XCQ7n",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Close icon",
+                              "width": 28,
+                              "height": 28,
+                              "icon": "x",
+                              "library": "lucide",
+                              "fill": "$color-text"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "variants",
+              "id": "w6ou3",
+              "name": "ExperienceCard",
+              "reusable": {
+                "layout": [
+                  "mobile",
+                  "desktop"
+                ],
+                "company": [
+                  "link",
+                  "plain"
+                ]
+              },
+              "layout": "vertical",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "I6mlOv",
+                  "name": "ExperienceCard mobile link",
+                  "theme": {
+                    "width": "320"
+                  },
+                  "reusable": {
+                    "layout": "mobile",
+                    "company": "link"
+                  },
+                  "width": 288,
+                  "layout": "vertical",
+                  "gap": "$card-gap",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Q1O6e7",
+                      "name": "Card number",
+                      "fill": "$color-text",
+                      "content": "01",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": 24,
+                      "fontWeight": "$weight-light",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "p0Zfd",
+                      "name": "Card heading",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bmG3o",
+                          "name": "Card top",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bQZNj",
+                              "name": "Card title",
+                              "fill": "$color-accent",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Software developer & UX/UI designer",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title",
+                              "fontSize": "$text-xl",
+                              "fontWeight": "$weight-regular"
+                            },
+                            {
+                              "type": "text",
+                              "id": "PuFBA",
+                              "name": "Card dates",
+                              "fill": "$color-text",
+                              "content": "2024 - currently",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ETsLw",
+                          "name": "Card company",
+                          "gap": 16,
+                          "padding": [
+                            0,
+                            0,
+                            32,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "y56vMe",
+                              "name": "Company prefix",
+                              "fill": "$color-text",
+                              "content": "at",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            },
+                            {
+                              "id": "HVcCO",
+                              "type": "ref",
+                              "ref": "cdNMv",
+                              "variant": {
+                                "kind": "inline",
+                                "state": "default"
+                              },
+                              "name": "Company link",
+                              "descendants": {
+                                "VtxZ8": {
+                                  "content": "Kaytek",
+                                  "fontSize": "$text-m"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ErHyQ",
+                      "name": "Card projects",
+                      "slot": [],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$project-gap",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "t6wNJ",
+                          "name": "Project text",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Design and development of new functionalities for the company's software platform.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BqibS",
+                          "name": "Project text",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Analyze and enhance the platform's UX/UI design.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pOWwe",
+                      "name": "Card tags",
+                      "slot": [
+                        "IgfJW"
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        "$tags-top",
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hZEmy",
+                          "name": "Tags row",
+                          "gap": "$tags-gap",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "vuThq",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag Vue.js",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "Vue.js"
+                                }
+                              }
+                            },
+                            {
+                              "id": "w03vw",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag CSS",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "CSS"
+                                }
+                              }
+                            },
+                            {
+                              "id": "yuL1p",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag Figma",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "Figma"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ktED9",
+                  "name": "ExperienceCard mobile plain",
+                  "theme": {
+                    "width": "320"
+                  },
+                  "reusable": {
+                    "layout": "mobile",
+                    "company": "plain"
+                  },
+                  "width": 288,
+                  "layout": "vertical",
+                  "gap": "$card-gap",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XlDKE",
+                      "name": "Card number",
+                      "fill": "$color-text",
+                      "content": "01",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": 24,
+                      "fontWeight": "$weight-light",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QJD5p",
+                      "name": "Card heading",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mwDhK",
+                          "name": "Card top",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JwEV7",
+                              "name": "Card title",
+                              "fill": "$color-accent",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Software developer & UX/UI designer",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title",
+                              "fontSize": "$text-xl",
+                              "fontWeight": "$weight-regular"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Yc4RK",
+                              "name": "Card dates",
+                              "fill": "$color-text",
+                              "content": "2024 - currently",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "W9Fx1",
+                          "name": "Card company",
+                          "gap": 16,
+                          "padding": [
+                            0,
+                            0,
+                            32,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bQvA5",
+                              "name": "Company prefix",
+                              "fill": "$color-text",
+                              "content": "at",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            },
+                            {
+                              "type": "text",
+                              "id": "p65gw",
+                              "name": "Company name",
+                              "fill": "$color-text",
+                              "content": "ATPO, Mendieta, EKIS",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MnXpx",
+                      "name": "Card projects",
+                      "slot": [],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$project-gap",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n57AA",
+                          "name": "Project text",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Design and development of new functionalities for the company's software platform.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Idg1Q",
+                          "name": "Project text",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Analyze and enhance the platform's UX/UI design.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LrCko",
+                      "name": "Card tags",
+                      "slot": [
+                        "IgfJW"
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        "$tags-top",
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "V6D47g",
+                          "name": "Tags row",
+                          "gap": "$tags-gap",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "M1Kjn",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag Vue.js",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "Vue.js"
+                                }
+                              }
+                            },
+                            {
+                              "id": "I6n0v5",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag CSS",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "CSS"
+                                }
+                              }
+                            },
+                            {
+                              "id": "BlBlZ",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag Figma",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "Figma"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "L0rmR8",
+                  "name": "ExperienceCard desktop link",
+                  "theme": {
+                    "width": "1180"
+                  },
+                  "reusable": {
+                    "layout": "desktop",
+                    "company": "link"
+                  },
+                  "width": 1052,
+                  "layout": "vertical",
+                  "gap": "$card-gap",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YKujD",
+                      "name": "Card number",
+                      "fill": "$color-text",
+                      "content": "01",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": 24,
+                      "fontWeight": "$weight-light",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uRoQF",
+                      "name": "Card heading",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "b3uVcl",
+                          "name": "Card top",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "justifyContent": "space_between",
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "m49ag",
+                              "name": "Card title",
+                              "fill": "$color-accent",
+                              "textGrowth": "fixed-width",
+                              "width": 760,
+                              "content": "Software developer & UX/UI designer",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title",
+                              "fontSize": "$text-xl",
+                              "fontWeight": "$weight-regular"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gmZMM",
+                              "name": "Card dates",
+                              "fill": "$color-text",
+                              "content": "2024 - currently",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xGvE8",
+                          "name": "Card company",
+                          "gap": 16,
+                          "padding": [
+                            0,
+                            0,
+                            32,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yDagA",
+                              "name": "Company prefix",
+                              "fill": "$color-text",
+                              "content": "at",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            },
+                            {
+                              "id": "S8QtG",
+                              "type": "ref",
+                              "ref": "cdNMv",
+                              "variant": {
+                                "kind": "inline",
+                                "state": "default"
+                              },
+                              "name": "Company link",
+                              "descendants": {
+                                "VtxZ8": {
+                                  "content": "Kaytek",
+                                  "fontSize": "$text-m"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Mwn3b",
+                      "name": "Card projects",
+                      "slot": [],
+                      "width": 736,
+                      "layout": "vertical",
+                      "gap": "$project-gap",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bD5ZK",
+                          "name": "Project text",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Design and development of new functionalities for the company's software platform.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TnAnf",
+                          "name": "Project text",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Analyze and enhance the platform's UX/UI design.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dEvAe",
+                      "name": "Card tags",
+                      "slot": [
+                        "IgfJW"
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        "$tags-top",
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wRU8w",
+                          "name": "Tags row",
+                          "gap": "$tags-gap",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "S1lKS",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag Vue.js",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "Vue.js"
+                                }
+                              }
+                            },
+                            {
+                              "id": "nZLnn",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag CSS",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "CSS"
+                                }
+                              }
+                            },
+                            {
+                              "id": "v9jvn",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag Figma",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "Figma"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "os9HW",
+                  "name": "ExperienceCard desktop plain",
+                  "theme": {
+                    "width": "1180"
+                  },
+                  "reusable": {
+                    "layout": "desktop",
+                    "company": "plain"
+                  },
+                  "width": 1052,
+                  "layout": "vertical",
+                  "gap": "$card-gap",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "G2AFcn",
+                      "name": "Card number",
+                      "fill": "$color-text",
+                      "content": "01",
+                      "lineHeight": "$line-height",
+                      "fontFamily": "$font-body",
+                      "fontSize": 24,
+                      "fontWeight": "$weight-light",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t1bYr",
+                      "name": "Card heading",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "isyqP",
+                          "name": "Card top",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "justifyContent": "space_between",
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "B2AAI4",
+                              "name": "Card title",
+                              "fill": "$color-accent",
+                              "textGrowth": "fixed-width",
+                              "width": 760,
+                              "content": "Software developer & UX/UI designer",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-title",
+                              "fontSize": "$text-xl",
+                              "fontWeight": "$weight-regular"
+                            },
+                            {
+                              "type": "text",
+                              "id": "A5JwRn",
+                              "name": "Card dates",
+                              "fill": "$color-text",
+                              "content": "2024 - currently",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Nyckl",
+                          "name": "Card company",
+                          "gap": 16,
+                          "padding": [
+                            0,
+                            0,
+                            32,
+                            0
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TxIa2",
+                              "name": "Company prefix",
+                              "fill": "$color-text",
+                              "content": "at",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gek47",
+                              "name": "Company name",
+                              "fill": "$color-text",
+                              "content": "ATPO, Mendieta, EKIS",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-m",
+                              "fontWeight": "$weight-light"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jHjmO",
+                      "name": "Card projects",
+                      "slot": [],
+                      "width": 736,
+                      "layout": "vertical",
+                      "gap": "$project-gap",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "A4Fy7",
+                          "name": "Project text",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Design and development of new functionalities for the company's software platform.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        },
+                        {
+                          "type": "text",
+                          "id": "S88NF",
+                          "name": "Project text",
+                          "fill": "$color-text",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Analyze and enhance the platform's UX/UI design.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "w9VLq",
+                      "name": "Card tags",
+                      "slot": [
+                        "IgfJW"
+                      ],
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        "$tags-top",
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "o53Fl",
+                          "name": "Tags row",
+                          "gap": "$tags-gap",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "O65f2",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag Vue.js",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "Vue.js"
+                                }
+                              }
+                            },
+                            {
+                              "id": "bfaLb",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag CSS",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "CSS"
+                                }
+                              }
+                            },
+                            {
+                              "id": "TcWPq",
+                              "type": "ref",
+                              "ref": "IgfJW",
+                              "name": "Tag Figma",
+                              "descendants": {
+                                "KCKla": {
+                                  "content": "Figma"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ],
+    "width": [
+      "320",
+      "1180"
+    ]
+  },
+  "variables": {
+    "color-green-lighter": {
+      "type": "color",
+      "value": "#9bdd9b"
+    },
+    "color-green-light": {
+      "type": "color",
+      "value": "#87cc87"
+    },
+    "color-green-dark": {
+      "type": "color",
+      "value": "#337c4e"
+    },
+    "color-pink-light": {
+      "type": "color",
+      "value": "#fec8c8"
+    },
+    "color-pink-dark": {
+      "type": "color",
+      "value": "#c9384f"
+    },
+    "color-light": {
+      "type": "color",
+      "value": "#f2f2f2"
+    },
+    "color-dark": {
+      "type": "color",
+      "value": "#292829"
+    },
+    "color-white": {
+      "type": "color",
+      "value": "#ffffff"
+    },
+    "color-grey": {
+      "type": "color",
+      "value": "#878787"
+    },
+    "color-light-grey": {
+      "type": "color",
+      "value": "#bcbcbc"
+    },
+    "color-lighter-grey": {
+      "type": "color",
+      "value": "#cccccc"
+    },
+    "color-bg": {
+      "type": "color",
+      "value": [
+        {
+          "value": "$color-light",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "$color-dark",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "color-text": {
+      "type": "color",
+      "value": [
+        {
+          "value": "$color-dark",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "$color-light",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "color-link": {
+      "type": "color",
+      "value": [
+        {
+          "value": "$color-green-dark",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "$color-green-lighter",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "color-accent": {
+      "type": "color",
+      "value": [
+        {
+          "value": "$color-pink-dark",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "$color-pink-light",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "color-border": {
+      "type": "color",
+      "value": [
+        {
+          "value": "$color-grey",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "$color-lighter-grey",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "font-title": {
+      "type": "string",
+      "value": "TRJN DaVinci"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "weight-light": {
+      "type": "string",
+      "value": "300"
+    },
+    "weight-regular": {
+      "type": "string",
+      "value": "400"
+    },
+    "weight-semibold": {
+      "type": "string",
+      "value": "600"
+    },
+    "text-xs": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 17.7,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "text-s": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 24,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "text-m": {
+      "type": "number",
+      "value": [
+        {
+          "value": 20,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 32,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "text-l": {
+      "type": "number",
+      "value": [
+        {
+          "value": 24,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 32,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "text-xl": {
+      "type": "number",
+      "value": [
+        {
+          "value": 19.2,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 64,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "text-2xl": {
+      "type": "number",
+      "value": [
+        {
+          "value": 25.6,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 80,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "text-hero": {
+      "type": "number",
+      "value": [
+        {
+          "value": 35.2,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 80,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "space-xxs": {
+      "type": "number",
+      "value": 4
+    },
+    "space-s": {
+      "type": "number",
+      "value": 16
+    },
+    "space-m": {
+      "type": "number",
+      "value": 24
+    },
+    "space-l": {
+      "type": "number",
+      "value": 32
+    },
+    "space-xl": {
+      "type": "number",
+      "value": 48
+    },
+    "header-pad-top": {
+      "type": "number",
+      "value": [
+        {
+          "value": 48,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 32,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "card-gap": {
+      "type": "number",
+      "value": [
+        {
+          "value": 8,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 32,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "project-gap": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 32,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "tags-gap": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 48,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "tags-top": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 32,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "about-year-top": {
+      "type": "number",
+      "value": [
+        {
+          "value": 48,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 0,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "radius-toggle": {
+      "type": "number",
+      "value": 10
+    },
+    "page-pad": {
+      "type": "number",
+      "value": [
+        {
+          "value": 0,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 48,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    },
+    "line-height": {
+      "type": "number",
+      "value": 1.15
+    },
+    "font-title-italic": {
+      "type": "string",
+      "value": "TRJN DaVinci"
+    },
+    "card-pad-x": {
+      "type": "number",
+      "value": [
+        {
+          "value": 0,
+          "theme": {
+            "width": "320"
+          }
+        },
+        {
+          "value": 24,
+          "theme": {
+            "width": "1180"
+          }
+        }
+      ]
+    }
+  },
+  "fileToken": "f47251f0-502f-4ad5-9e58-0e2ffe0979d8",
+  "fonts": [
+    {
+      "name": "TRJN DaVinci",
+      "url": "TRJNDaVinci-Italic-fixed.otf",
+      "style": "italic"
+    },
+    {
+      "name": "TRJN DaVinci",
+      "url": "TRJNDaVinci-Regular.woff"
+    }
+  ]
+}
