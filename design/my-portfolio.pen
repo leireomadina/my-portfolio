@@ -209,17 +209,99 @@
                   "fontWeight": "$weight-light"
                 },
                 {
-                  "type": "text",
-                  "id": "qF5rH",
+                  "type": "frame",
+                  "id": "SoQNr",
                   "name": "About job",
-                  "fill": "$color-text",
-                  "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Currently working at Kaytek, an innovative startup focused on smart factory solutions.",
-                  "lineHeight": "$line-height",
-                  "fontFamily": "$font-body",
-                  "fontSize": "$text-l",
-                  "fontWeight": "$weight-light"
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cWHee",
+                      "name": "About job line 1",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MdPk5",
+                          "name": "About job line 1 run",
+                          "fill": "$color-text",
+                          "content": "Currently working at",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jExid",
+                      "name": "About job line 2",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "id": "UnLJf",
+                          "type": "ref",
+                          "ref": "cdNMv",
+                          "variant": {
+                            "kind": "inline",
+                            "state": "default"
+                          },
+                          "name": "Kaytek link"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zM4K8",
+                          "name": "About job line 2 run",
+                          "fill": "$color-text",
+                          "content": ", an innovative",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Dr4SS",
+                      "name": "About job line 3",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "T6p52",
+                          "name": "About job line 3 run",
+                          "fill": "$color-text",
+                          "content": "startup focused on smart",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PI9yt",
+                      "name": "About job line 4",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NwtvH",
+                          "name": "About job line 4 run",
+                          "fill": "$color-text",
+                          "content": "factory solutions.",
+                          "lineHeight": "$line-height",
+                          "fontFamily": "$font-body",
+                          "fontSize": "$text-l",
+                          "fontWeight": "$weight-light"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "type": "frame",
@@ -1459,17 +1541,91 @@
                       "height": 1
                     },
                     {
-                      "type": "text",
-                      "id": "ut1ww",
+                      "type": "frame",
+                      "id": "NOOKi",
                       "name": "About job",
-                      "fill": "$color-text",
-                      "textGrowth": "fixed-width",
                       "width": 438,
-                      "content": "Currently working at Kaytek, an innovative startup focused on smart factory solutions.",
-                      "lineHeight": "$line-height",
-                      "fontFamily": "$font-body",
-                      "fontSize": "$text-l",
-                      "fontWeight": "$weight-light"
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "YitaH",
+                          "name": "About job line 1",
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "i8uic",
+                              "name": "About job line 1 run",
+                              "fill": "$color-text",
+                              "content": "Currently working at ",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-l",
+                              "fontWeight": "$weight-light"
+                            },
+                            {
+                              "id": "USdID",
+                              "type": "ref",
+                              "ref": "cdNMv",
+                              "variant": {
+                                "kind": "inline",
+                                "state": "default"
+                              },
+                              "name": "Kaytek link"
+                            },
+                            {
+                              "type": "text",
+                              "id": "s1qxm",
+                              "name": "About job line 1 run",
+                              "fill": "$color-text",
+                              "content": ",",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-l",
+                              "fontWeight": "$weight-light"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "edUWw",
+                          "name": "About job line 2",
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GSflO",
+                              "name": "About job line 2 run",
+                              "fill": "$color-text",
+                              "content": "an innovative startup focused",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-l",
+                              "fontWeight": "$weight-light"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "I3yzG",
+                          "name": "About job line 3",
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "K73xT9",
+                              "name": "About job line 3 run",
+                              "fill": "$color-text",
+                              "content": "on smart factory solutions.",
+                              "lineHeight": "$line-height",
+                              "fontFamily": "$font-body",
+                              "fontSize": "$text-l",
+                              "fontWeight": "$weight-light"
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -2860,6 +3016,11 @@
                     "kind": "inline",
                     "state": "default"
                   },
+                  "stroke": "$color-link",
+                  "strokeWidth": {
+                    "bottom": 1.5
+                  },
+                  "strokeAlignment": "inner",
                   "children": [
                     {
                       "type": "text",
@@ -2882,6 +3043,11 @@
                     "kind": "inline",
                     "state": "hover"
                   },
+                  "stroke": "$color-link",
+                  "strokeWidth": {
+                    "bottom": 3
+                  },
+                  "strokeAlignment": "inner",
                   "children": [
                     {
                       "type": "text",
