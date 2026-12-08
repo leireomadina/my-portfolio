@@ -4473,7 +4473,7 @@
     },
     "font-body": {
       "type": "string",
-      "value": "Inter"
+      "value": "Inter 18pt"
     },
     "weight-light": {
       "type": "string",
@@ -4777,6 +4777,23 @@
   },
   "fileToken": "f47251f0-502f-4ad5-9e58-0e2ffe0979d8",
   "fonts": [
+    {
+      "name": "Inter 18pt",
+      "url": "../public/fonts/Inter-Light.ttf"
+    },
+    {
+      "name": "Inter 18pt",
+      "url": "../public/fonts/Inter-LightItalic.ttf",
+      "style": "italic"
+    },
+    {
+      "name": "Inter 18pt",
+      "url": "../public/fonts/Inter-Regular.ttf"
+    },
+    {
+      "name": "Inter 18pt",
+      "url": "../public/fonts/Inter-SemiBold.ttf"
+    },
     {
       "name": "TRJN DaVinci",
       "url": "fonts/TRJNDaVinci-Italic-fixed.otf",
