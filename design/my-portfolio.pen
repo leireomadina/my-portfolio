@@ -4613,12 +4613,12 @@
   "fonts": [
     {
       "name": "TRJN DaVinci",
-      "url": "TRJNDaVinci-Italic-fixed.otf",
+      "url": "fonts/TRJNDaVinci-Italic-fixed.otf",
       "style": "italic"
     },
     {
       "name": "TRJN DaVinci",
-      "url": "TRJNDaVinci-Regular.woff"
+      "url": "fonts/TRJNDaVinci-Regular.woff"
     }
   ]
 }
