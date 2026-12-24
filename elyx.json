@@ -1,0 +1,30 @@
+{
+  "name": "my-portfolio",
+  "files": {
+    "include": [
+      "design/elyx",
+      "design/fonts",
+      "public/fonts",
+      "src/assets"
+    ],
+    "exclude": [
+      "public/fonts/TRJNDaVinci-*"
+    ]
+  },
+  "fonts": {
+    "include": [
+      "public/fonts",
+      "design/fonts"
+    ]
+  },
+  "assets": {
+    "include": [
+      "design/elyx/icons",
+      "src/assets"
+    ]
+  },
+  "color": {
+    "space": "sRGB",
+    "encoding": "hex"
+  }
+}

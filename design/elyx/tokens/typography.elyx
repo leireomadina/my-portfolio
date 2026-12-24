@@ -1,0 +1,30 @@
+import "./typography-1180.elyx" as desktop
+
+export fonts = tokens {
+  title: "TRJN DaVinci",
+  body: "Inter 18pt",
+  body-strong: "Inter"
+}
+
+export styles = tokens {
+  regular: "Regular",
+  italic: "Italic",
+  light: "Light",
+  light-italic: "Light Italic",
+  semibold: "SemiBold"
+}
+
+export leading = tokens {
+  base: 1.15
+}
+
+@variants(desktop.sizes-1180)
+export sizes = tokens {
+  text-xs: 16,
+  text-s: 16,
+  text-m: 20,
+  text-l: 24,
+  text-xl: 19.2,
+  text-2xl: 25.6,
+  text-hero: 35.2
+}

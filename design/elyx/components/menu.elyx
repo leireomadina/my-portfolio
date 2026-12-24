@@ -1,0 +1,136 @@
+use "public/fonts/Inter-Regular.ttf"
+
+import "design/elyx/tokens/colors.elyx" as colors
+import "design/elyx/tokens/spacing.elyx" as spacing
+import "design/elyx/components/link.elyx" as link
+import "design/elyx/components/theme-toggler.elyx" as toggler
+import "design/elyx/icons/close.svg" as close
+
+@variants(menu-desktop)
+export menu = frame {
+  left: 0px,
+  top: 0px,
+  layout: {stack: {align-items: .center, item-gap: spacing.space.m}},
+  children: [theme-toggle, hamburger],
+
+  theme-toggle = frame : toggler.theme-toggler {}
+
+  hamburger = frame {
+    width: 28px,
+    height: 28px,
+    layout: {
+      stack: {direction: .column, justify-content: .center, item-gap: 6px}
+    },
+    children: [bar-top, bar-middle, bar-bottom],
+
+    bar-top = shape {
+      width: 28px,
+      height: 2px,
+      fill: colors.roles.text-color,
+      type: .rect,
+      corner-radius: 2px
+    }
+
+    bar-middle = shape {
+      width: 28px,
+      height: 2px,
+      fill: colors.roles.text-color,
+      type: .rect,
+      corner-radius: 2px
+    }
+
+    bar-bottom = shape {
+      width: 28px,
+      height: 2px,
+      fill: colors.roles.text-color,
+      type: .rect,
+      corner-radius: 2px
+    }
+  }
+}
+
+@context(width="1180")
+export menu-desktop = frame : menu {
+  left: 0px,
+  top: 100px,
+  layout.stack.item-gap: spacing.space.xl,
+  overrides: [insert(links, after = .nil), remove(menu.hamburger)],
+
+  links = frame {
+    layout: {stack: {align-items: .center, item-gap: spacing.space.m}},
+    children: [about, socials, experience],
+
+    about = frame : link.link {
+      label {
+        contents: "About"
+      }
+    }
+
+    socials = frame : link.link {
+      label {
+        contents: "Socials"
+      }
+    }
+
+    experience = frame : link.link {
+      label {
+        contents: "Experience"
+      }
+    }
+  }
+}
+
+export menu-open = frame {
+  left: 480px,
+  top: 0px,
+  width: 320px,
+  height: 800px,
+  fill: colors.roles.bg,
+  children: [links, close-button],
+
+  links = frame {
+    left: 0px,
+    top: 0px,
+    width: 100%,
+    height: 100%,
+    layout: {
+      stack: {
+        direction: .column,
+        justify-content: .center,
+        align-items: .center,
+        item-gap: spacing.space.l
+      }
+    },
+    children: [about, socials, experience],
+
+    about = frame : link.link {
+      label {
+        contents: "About",
+        font-size: 32
+      }
+    }
+
+    socials = frame : link.link {
+      label {
+        contents: "Socials",
+        font-size: 32
+      }
+    }
+
+    experience = frame : link.link {
+      label {
+        contents: "Experience",
+        font-size: 32
+      }
+    }
+  }
+
+  close-button = asset {
+    top: 54px,
+    right: 16px,
+    width: 28px,
+    height: 28px,
+    fill: colors.roles.text-color,
+    contents: close
+  }
+}

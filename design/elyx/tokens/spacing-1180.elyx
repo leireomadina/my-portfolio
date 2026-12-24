@@ -1,0 +1,15 @@
+import "./spacing.elyx" as spacing
+
+@context(width="1180")
+file {}
+
+export layout-1180 = tokens : spacing.fluid {
+  page-pad: 48,
+  header-pad-top: 32,
+  card-gap: 32,
+  card-pad-x: 24,
+  project-gap: 32,
+  tags-gap: 48,
+  tags-top: 32,
+  about-year-top: 0
+}

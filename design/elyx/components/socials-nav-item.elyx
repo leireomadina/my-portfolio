@@ -1,0 +1,39 @@
+use "public/fonts/Inter-Regular.ttf"
+
+import "design/elyx/tokens/colors.elyx" as colors
+import "design/elyx/tokens/typography.elyx" as type-tokens
+import "design/elyx/tokens/spacing.elyx" as spacing
+import "design/elyx/icons/arrow-diagonal-up-right.svg" as arrow
+
+@variants(socials-nav-item-hover)
+export socials-nav-item = frame {
+  left: 0px,
+  top: 0px,
+  width: 288px,
+  layout: {stack: {justify-content: .space-between, align-items: .center}},
+  border: {color: colors.roles.link, opacity: 0.45, width: 2px, sides: .bottom},
+  padding: [spacing.space.xxs, spacing.space.xxs, 6px],
+  children: [label, glyph],
+
+  label = text {
+    fill: colors.roles.link,
+    contents: "LinkedIn",
+    font-size: type-tokens.sizes.text-l,
+    font-family: type-tokens.fonts.body-strong,
+    font-style: type-tokens.styles.regular,
+    line-height: type-tokens.leading.base
+  }
+
+  glyph = asset {
+    width: 48px,
+    height: 48px,
+    fill: colors.roles.link,
+    contents: arrow
+  }
+}
+
+export socials-nav-item-hover = frame : socials-nav-item {
+  left: 0px,
+  top: 140px,
+  border[0].opacity: 1
+}

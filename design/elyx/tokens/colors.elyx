@@ -1,0 +1,30 @@
+import "./colors-dark.elyx" as dark
+
+export palette = tokens {
+  green-lighter: #9bdd9b,
+  green-light: #87cc87,
+  green-dark: #337c4e,
+  pink-light: #fec8c8,
+  pink-dark: #c9384f,
+  light: #f2f2f2,
+  dark: #292829,
+  white: .white,
+  grey: #878787,
+  light-grey: #bcbcbc,
+  lighter-grey: #cccccc
+}
+
+@variants(dark.roles-dark)
+export roles = tokens {
+  bg: palette.light,
+  text-color: palette.dark,
+  link: palette.green-dark,
+  accent: palette.pink-dark,
+  border: palette.grey
+}
+
+@variants(dark.toggle-dark)
+export toggle = tokens {
+  moon: palette.dark,
+  sun: .transparent
+}

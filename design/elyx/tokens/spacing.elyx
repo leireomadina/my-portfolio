@@ -1,0 +1,25 @@
+import "./spacing-1180.elyx" as desktop
+
+export space = tokens {
+  xxs: 4,
+  s: 16,
+  m: 24,
+  l: 32,
+  xl: 48
+}
+
+export radius = tokens {
+  toggle: 10
+}
+
+@variants(desktop.layout-1180)
+export fluid = tokens {
+  page-pad: 0,
+  header-pad-top: 48,
+  card-gap: 8,
+  card-pad-x: 0,
+  project-gap: 16,
+  tags-gap: 16,
+  tags-top: 16,
+  about-year-top: 48
+}

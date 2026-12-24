@@ -1,0 +1,14 @@
+import "./typography.elyx" as typography
+
+@context(width="1180")
+file {}
+
+export sizes-1180 = tokens : typography.sizes {
+  text-xs: 17.7,
+  text-s: 24,
+  text-m: 32,
+  text-l: 32,
+  text-xl: 64,
+  text-2xl: 80,
+  text-hero: 80
+}

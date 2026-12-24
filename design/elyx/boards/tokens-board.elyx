@@ -1,0 +1,976 @@
+use "public/fonts/Inter-Light.ttf"
+use "public/fonts/Inter-Regular.ttf"
+use "design/fonts/TRJNDaVinci-Regular.woff"
+use "design/fonts/TRJNDaVinci-Italic-fixed.otf"
+
+import "design/elyx/tokens/colors.elyx" as colors
+import "design/elyx/tokens/typography.elyx" as type-tokens
+import "design/elyx/tokens/spacing.elyx" as spacing
+
+@with-context(appearance="light")
+colours_light = frame {
+  left: 0px,
+  top: 0px,
+  width: 880px,
+  layout: {stack: {direction: .column, item-gap: spacing.space.m}},
+  fill: colors.roles.bg,
+  padding: spacing.space.xl,
+  children: [roles_title, roles_row, palette_title, palette_row],
+
+  roles_title = text {
+    fill: colors.roles.text-color,
+    contents: "Role colours",
+    font-size: 24,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light
+  }
+
+  roles_row = frame {
+    width: 100%,
+    layout: {stack: {item-gap: 16px, wrap: .true, line-gap: 24px}},
+    children: [sw_bg, sw_text_color, sw_link, sw_accent, sw_border],
+
+    sw_bg = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.bg,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "bg",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_text_color = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.text-color,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "text-color",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_link = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.link,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "link",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_accent = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.accent,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "accent",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_border = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.border,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "border",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+  }
+
+  palette_title = text {
+    fill: colors.roles.text-color,
+    contents: "Palette",
+    font-size: 24,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light
+  }
+
+  palette_row = frame {
+    width: 100%,
+    layout: {stack: {item-gap: 16px, wrap: .true, line-gap: 24px}},
+    children: [
+      sw_green_lighter,
+      sw_green_light,
+      sw_green_dark,
+      sw_pink_light,
+      sw_pink_dark,
+      sw_light,
+      sw_dark,
+      sw_white,
+      sw_grey,
+      sw_light_grey,
+      sw_lighter_grey
+    ],
+
+    sw_green_lighter = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.green-lighter,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "green-lighter",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_green_light = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.green-light,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "green-light",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_green_dark = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.green-dark,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "green-dark",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_pink_light = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.pink-light,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "pink-light",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_pink_dark = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.pink-dark,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "pink-dark",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_light = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.light,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "light",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_dark = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.dark,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "dark",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_white = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.white,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "white",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_grey = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.grey,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "grey",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_light_grey = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.light-grey,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "light-grey",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_lighter_grey = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.lighter-grey,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "lighter-grey",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+  }
+}
+
+@with-context(appearance="dark")
+colours_dark = frame {
+  left: 1100px,
+  top: 0px,
+  width: 880px,
+  layout: {stack: {direction: .column, item-gap: spacing.space.m}},
+  fill: colors.roles.bg,
+  padding: spacing.space.xl,
+  children: [roles_title, roles_row, palette_title, palette_row],
+
+  roles_title = text {
+    fill: colors.roles.text-color,
+    contents: "Role colours",
+    font-size: 24,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light
+  }
+
+  roles_row = frame {
+    width: 100%,
+    layout: {stack: {item-gap: 16px, wrap: .true, line-gap: 24px}},
+    children: [sw_bg, sw_text_color, sw_link, sw_accent, sw_border],
+
+    sw_bg = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.bg,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "bg",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_text_color = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.text-color,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "text-color",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_link = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.link,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "link",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_accent = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.accent,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "accent",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_border = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.roles.border,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "border",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+  }
+
+  palette_title = text {
+    fill: colors.roles.text-color,
+    contents: "Palette",
+    font-size: 24,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light
+  }
+
+  palette_row = frame {
+    width: 100%,
+    layout: {stack: {item-gap: 16px, wrap: .true, line-gap: 24px}},
+    children: [
+      sw_green_lighter,
+      sw_green_light,
+      sw_green_dark,
+      sw_pink_light,
+      sw_pink_dark,
+      sw_light,
+      sw_dark,
+      sw_white,
+      sw_grey,
+      sw_light_grey,
+      sw_lighter_grey
+    ],
+
+    sw_green_lighter = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.green-lighter,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "green-lighter",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_green_light = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.green-light,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "green-light",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_green_dark = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.green-dark,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "green-dark",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_pink_light = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.pink-light,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "pink-light",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_pink_dark = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.pink-dark,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "pink-dark",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_light = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.light,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "light",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_dark = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.dark,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "dark",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_white = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.white,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "white",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_grey = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.grey,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "grey",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_light_grey = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.light-grey,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "light-grey",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+
+    sw_lighter_grey = frame {
+      width: 120px,
+      layout: {stack: {direction: .column, item-gap: 8px}},
+      children: [chip, caption],
+
+      chip = frame {
+        width: 120px,
+        height: 72px,
+        fill: colors.palette.lighter-grey,
+        border: colors.roles.border,
+        corner-radius: 8px
+      }
+
+      caption = text {
+        fill: colors.roles.text-color,
+        contents: "lighter-grey",
+        font-size: 14,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light
+      }
+    }
+  }
+}
+
+@with-context(width)
+type_320 = frame {
+  left: 0px,
+  top: 800px,
+  width: 320px,
+  layout: {stack: {direction: .column, item-gap: spacing.space.m}},
+  fill: colors.roles.bg,
+  padding: spacing.space.s,
+  children: [hero, t2xl, xl, l, m, s, xs],
+
+  hero = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "I build with intention",
+    font-size: type-tokens.sizes.text-hero,
+    font-family: type-tokens.fonts.title,
+    font-style: type-tokens.styles.regular,
+    line-height: type-tokens.leading.base
+  }
+
+  t2xl = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "Web development.",
+    font-size: type-tokens.sizes.text-2xl,
+    font-family: type-tokens.fonts.title,
+    font-style: type-tokens.styles.regular,
+    line-height: type-tokens.leading.base
+  }
+
+  xl = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "Software developer",
+    font-size: type-tokens.sizes.text-xl,
+    font-family: type-tokens.fonts.title,
+    font-style: type-tokens.styles.regular,
+    line-height: type-tokens.leading.base
+  }
+
+  l = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "Body text",
+    font-size: type-tokens.sizes.text-l,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light,
+    line-height: type-tokens.leading.base
+  }
+
+  m = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "2024 - currently",
+    font-size: type-tokens.sizes.text-m,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light,
+    line-height: type-tokens.leading.base
+  }
+
+  s = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "Vue.js",
+    font-size: type-tokens.sizes.text-s,
+    font-family: type-tokens.fonts.title,
+    font-style: type-tokens.styles.italic,
+    line-height: type-tokens.leading.base
+  }
+
+  xs = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "About",
+    font-size: type-tokens.sizes.text-xs,
+    font-family: type-tokens.fonts.body-strong,
+    font-style: type-tokens.styles.regular,
+    line-height: type-tokens.leading.base
+  }
+}
+
+@with-context(width="1180")
+type_1180 = frame {
+  left: 560px,
+  top: 800px,
+  width: 880px,
+  layout: {stack: {direction: .column, item-gap: spacing.space.m}},
+  fill: colors.roles.bg,
+  padding: spacing.space.s,
+  children: [hero, t2xl, xl, l, m, s, xs],
+
+  hero = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "I build with intention",
+    font-size: type-tokens.sizes.text-hero,
+    font-family: type-tokens.fonts.title,
+    font-style: type-tokens.styles.regular,
+    line-height: type-tokens.leading.base
+  }
+
+  t2xl = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "Web development.",
+    font-size: type-tokens.sizes.text-2xl,
+    font-family: type-tokens.fonts.title,
+    font-style: type-tokens.styles.regular,
+    line-height: type-tokens.leading.base
+  }
+
+  xl = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "Software developer",
+    font-size: type-tokens.sizes.text-xl,
+    font-family: type-tokens.fonts.title,
+    font-style: type-tokens.styles.regular,
+    line-height: type-tokens.leading.base
+  }
+
+  l = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "Body text",
+    font-size: type-tokens.sizes.text-l,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light,
+    line-height: type-tokens.leading.base
+  }
+
+  m = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "2024 - currently",
+    font-size: type-tokens.sizes.text-m,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light,
+    line-height: type-tokens.leading.base
+  }
+
+  s = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "Vue.js",
+    font-size: type-tokens.sizes.text-s,
+    font-family: type-tokens.fonts.title,
+    font-style: type-tokens.styles.italic,
+    line-height: type-tokens.leading.base
+  }
+
+  xs = text {
+    width: 100%,
+    fill: colors.roles.text-color,
+    contents: "About",
+    font-size: type-tokens.sizes.text-xs,
+    font-family: type-tokens.fonts.body-strong,
+    font-style: type-tokens.styles.regular,
+    line-height: type-tokens.leading.base
+  }
+}
