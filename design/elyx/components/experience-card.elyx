@@ -1,0 +1,204 @@
+use "public/fonts/Inter-Regular.ttf"
+use "public/fonts/Inter-Light.ttf"
+use "public/fonts/Inter-LightItalic.ttf"
+use "design/fonts/TRJNDaVinci-Regular.woff"
+use "design/fonts/TRJNDaVinci-Italic-fixed.otf"
+
+import "design/elyx/tokens/colors.elyx" as colors
+import "design/elyx/tokens/typography.elyx" as type-tokens
+import "design/elyx/tokens/spacing.elyx" as spacing
+import "design/elyx/components/link.elyx" as link
+import "design/elyx/components/tag.elyx" as tag
+
+@variants(experience-card-desktop, experience-card-plain)
+export experience-card = frame {
+  left: 0px,
+  top: 0px,
+  width: 288px,
+  layout: {stack: {direction: .column, item-gap: spacing.fluid.card-gap}},
+  border: {color: colors.roles.border, sides: .bottom},
+  padding: [spacing.space.l, spacing.fluid.card-pad-x, 41px],
+  children: [number, heading, projects, tags],
+
+  number = text {
+    fill: colors.roles.text-color,
+    contents: "01",
+    font-size: 24,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light-italic,
+    line-height: type-tokens.leading.base
+  }
+
+  heading = frame {
+    width: 100%,
+    layout: {stack: {direction: .column}},
+    children: [top-row, company],
+
+    top-row = frame {
+      width: 100%,
+      layout: {stack: {direction: .column}},
+      children: [title, dates],
+
+      title = text {
+        width: 100%,
+        fill: colors.roles.accent,
+        subrange: {range: [9, 18], font-style: type-tokens.styles.italic},
+        contents: "Software developer",
+        font-size: type-tokens.sizes.text-xl,
+        font-family: type-tokens.fonts.title,
+        font-style: type-tokens.styles.regular,
+        line-height: type-tokens.leading.base
+      }
+
+      dates = text {
+        min-height: 27.6px,
+        fill: colors.roles.text-color,
+        contents: "2024 - currently",
+        font-size: type-tokens.sizes.text-m,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base,
+        vertical-align: .bottom
+      }
+    }
+
+    company = frame {
+      width: 100%,
+      layout: {stack: {item-gap: spacing.space.s}},
+      padding-bottom: spacing.space.l,
+      children: [preposition, company-link],
+
+      preposition = text {
+        fill: colors.roles.text-color,
+        contents: "at",
+        font-size: type-tokens.sizes.text-m,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+
+      company-link = frame : link.link-inline {}
+    }
+  }
+
+  projects = frame {
+    width: 100%,
+    layout: {stack: {direction: .column, item-gap: spacing.fluid.project-gap}},
+    children: project-1,
+
+    project-1 = text {
+      width: 100%,
+      fill: colors.roles.text-color,
+      contents: "What the project was about.",
+      font-size: type-tokens.sizes.text-l,
+      font-family: type-tokens.fonts.body,
+      font-style: type-tokens.styles.light,
+      line-height: type-tokens.leading.base
+    }
+  }
+
+  tags = frame {
+    width: 100%,
+    layout: {
+      stack: {
+        align-items: .center,
+        item-gap: spacing.fluid.tags-gap,
+        wrap: .true,
+        line-gap: spacing.fluid.tags-gap
+      }
+    },
+    padding-top: spacing.fluid.tags-top,
+    children: tag-1,
+
+    tag-1 = frame : tag.tag {}
+  }
+}
+
+@context(width="1180")
+export experience-card-desktop = frame : experience-card {
+  left: 400px,
+  top: 0px,
+  width: 1052px,
+
+  heading {
+    top-row {
+      title {
+        width: .auto
+      }
+
+      layout.stack.direction: .row,
+      layout.stack.justify-content: .space-between,
+      layout.stack.align-items: .end,
+      layout.stack.item-gap: spacing.space.s,
+
+      dates {
+        min-height: .nil
+      }
+    }
+  }
+
+  projects {
+    width: 70%
+  }
+}
+
+@variants(experience-card-plain-desktop)
+export experience-card-plain = frame : experience-card {
+  left: 0px,
+  top: 560px,
+
+  heading {
+    company {
+      overrides: [
+        insert(
+          company-name,
+          after = experience-card.heading.company.preposition
+        ),
+        remove(experience-card.heading.company.company-link)
+      ],
+
+      preposition {
+        contents: "as"
+      }
+    }
+  }
+
+  company-name = text {
+    fill: colors.roles.text-color,
+    contents: "Freelance",
+    font-size: type-tokens.sizes.text-m,
+    font-family: type-tokens.fonts.body,
+    font-style: type-tokens.styles.light,
+    line-height: type-tokens.leading.base
+  }
+}
+
+@context(width="1180")
+export experience-card-plain-desktop = frame : experience-card-plain {
+  left: 400px,
+  top: 560px,
+  width: 1052px,
+
+  heading {
+    top-row {
+      title {
+        subrange[1].range: [0, 8],
+        subrange[1].underline: .none,
+        width: .auto
+      }
+
+      layout.stack.direction: .row,
+      layout.stack.justify-content: .space-between,
+      layout.stack.align-items: .end,
+      layout.stack.item-gap: spacing.space.s,
+
+      dates {
+        min-height: .nil
+      }
+    }
+  }
+
+  projects {
+    width: 70%
+  }
+}

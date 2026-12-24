@@ -1,0 +1,20 @@
+use "design/fonts/TRJNDaVinci-Italic-fixed.otf"
+
+import "design/elyx/tokens/colors.elyx" as colors
+import "design/elyx/tokens/typography.elyx" as type-tokens
+
+export tag = frame {
+  left: 0px,
+  top: 0px,
+  layout: {stack: {}},
+  children: label,
+
+  label = text {
+    fill: colors.roles.text-color,
+    contents: "Vue.js",
+    font-size: type-tokens.sizes.text-s,
+    font-family: type-tokens.fonts.title,
+    font-style: type-tokens.styles.italic,
+    line-height: type-tokens.leading.base
+  }
+}

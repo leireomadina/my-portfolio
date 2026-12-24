@@ -1,0 +1,17 @@
+import "./colors.elyx" as colors
+
+@context(appearance="dark")
+file {}
+
+export roles-dark = tokens : colors.roles {
+  bg: colors.palette.dark,
+  text-color: colors.palette.light,
+  link: colors.palette.green-lighter,
+  accent: colors.palette.pink-light,
+  border: colors.palette.lighter-grey
+}
+
+export toggle-dark = tokens : colors.toggle {
+  moon: .transparent,
+  sun: colors.palette.light
+}

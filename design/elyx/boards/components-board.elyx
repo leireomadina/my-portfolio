@@ -1,0 +1,1588 @@
+use "public/fonts/Inter-Light.ttf"
+use "public/fonts/Inter-Regular.ttf"
+use "design/fonts/TRJNDaVinci-Regular.woff"
+use "design/fonts/TRJNDaVinci-Italic-fixed.otf"
+
+import "design/elyx/tokens/colors.elyx" as colors
+import "design/elyx/tokens/typography.elyx" as type-tokens
+import "design/elyx/tokens/spacing.elyx" as spacing
+import "design/elyx/components/experience-card.elyx" as ec
+import "design/elyx/components/tag.elyx" as tag
+import "design/elyx/components/menu.elyx" as menu
+import "design/elyx/components/socials-nav-item.elyx" as social
+
+@with-context(width, appearance="light")
+mobile-light = frame {
+  left: 0px,
+  top: 0px,
+  width: 320px,
+  layout: {stack: {direction: .column}},
+  fill: colors.roles.bg,
+  padding: spacing.space.s,
+  children: [
+    site-menu,
+    gap,
+    social-1,
+    social-2,
+    social-3,
+    card-1,
+    card-2,
+    card-3,
+    card-4
+  ],
+
+  site-menu = frame : menu.menu {}
+
+  gap = frame {
+    width: 100%,
+    height: 48px
+  }
+
+  social-1 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "LinkedIn"
+    }
+  }
+
+  social-2 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "Github"
+    }
+  }
+
+  social-3 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "Behance"
+    }
+  }
+
+  card-1 = frame : ec.experience-card {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [9, 18],
+          subrange[1].range: [27, 35],
+          subrange[0].font-style: type-tokens.styles.italic,
+          subrange[1].font-style: type-tokens.styles.italic,
+          contents: "Software developer & UX/UI designer"
+        }
+
+        dates {
+          contents: "2024 - currently"
+        }
+      }
+
+      company {
+        company-link {
+          label {
+            contents: "Kaytek"
+          }
+        }
+      }
+    }
+
+    number {
+      contents: "01"
+    }
+
+    projects {
+      overrides: [
+        insert(project-2, after = ec.experience-card.projects.project-1)
+      ],
+
+      project-1 {
+        contents: "Design and development of new functionalities for the company's software platform focused on digitalising processes and organizations of the industrial sector."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5),
+        insert(tag-7, after = tag-6)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Vue.js"
+        }
+      }
+    }
+
+    project-2 = text : ec.experience-card.projects.project-1 {
+      contents: "Analyze and enhance the platform's UX/UI design by identifying areas for improvement, ensuring design consistency, and proposing solutions to optimize user experience and accessibility."
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "Vuetify"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "JavaScript"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "Cypress"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "UI/UX Design"
+      }
+    }
+
+    tag-7 = frame : tag.tag {
+      label {
+        contents: "Figma"
+      }
+    }
+  }
+
+  card-2 = frame : ec.experience-card {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [11, 20],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Full-stack developer"
+        }
+
+        dates {
+          contents: "2021 - 2024"
+        }
+      }
+
+      company {
+        company-link {
+          label {
+            contents: "Zorraquino"
+          }
+        }
+      }
+    }
+
+    number {
+      contents: "02"
+    }
+
+    projects {
+      overrides: [
+        insert(project-2, after = ec.experience-card.projects.project-1),
+        insert(project-3, after = project-2)
+      ],
+
+      project-1 {
+        contents: "Websites development, business logic and leads management for a banking sector client, working hand in hand with design and marketing with focus on UX and conversion."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Vue.js"
+        }
+      }
+    }
+
+    project-2 = text : ec.experience-card.projects.project-1 {
+      contents: "New design system development for a telecommunications business group, creating components and contributing to improve brand consistency and project scalability."
+    }
+
+    project-3 = text : ec.experience-card.projects.project-1 {
+      contents: "Hybrid mobile app development focused on smart boilers, including new functionalities and improving usability."
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "SASS"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "JavaScript"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "PHP"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "MySQL"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+  }
+
+  card-3 = frame : ec.experience-card-plain {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [14, 22],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Graphic & web designer"
+        }
+
+        dates {
+          contents: "2018 - 2020"
+        }
+      }
+
+      company {
+        preposition {
+          contents: "as"
+        }
+
+        company-name {
+          contents: "Freelance"
+        }
+      }
+    }
+
+    number {
+      contents: "03"
+    }
+
+    projects {
+      project-1 {
+        contents: "Collaborating with a freelance designer in branding, web and brand creation processes."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Wordpress"
+        }
+      }
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "HTML"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "Photoshop"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "UX/UI Design"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "Graphic Design"
+      }
+    }
+  }
+
+  card-4 = frame : ec.experience-card-plain {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [10, 19],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Technical architect"
+        }
+
+        dates {
+          contents: "2014 - 2019"
+        }
+      }
+
+      company {
+        preposition {
+          contents: "at"
+        }
+
+        company-name {
+          contents: "ATPO, Mendieta, EKIS"
+        }
+      }
+    }
+
+    number {
+      contents: "04"
+    }
+
+    projects {
+      project-1 {
+        contents: "I took part in interior design, rehabilitation, restoration and heritage research projects."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Interior Design"
+        }
+      }
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "SketchUp"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "Project planning"
+      }
+    }
+  }
+}
+
+@with-context(width, appearance="dark")
+mobile-dark = frame {
+  left: 440px,
+  top: 0px,
+  width: 320px,
+  layout: {stack: {direction: .column}},
+  fill: colors.roles.bg,
+  padding: spacing.space.s,
+  children: [
+    site-menu,
+    gap,
+    social-1,
+    social-2,
+    social-3,
+    card-1,
+    card-2,
+    card-3,
+    card-4
+  ],
+
+  site-menu = frame : menu.menu {}
+
+  gap = frame {
+    width: 100%,
+    height: 48px
+  }
+
+  social-1 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "LinkedIn"
+    }
+  }
+
+  social-2 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "Github"
+    }
+  }
+
+  social-3 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "Behance"
+    }
+  }
+
+  card-1 = frame : ec.experience-card {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [9, 18],
+          subrange[1].range: [27, 35],
+          subrange[0].font-style: type-tokens.styles.italic,
+          subrange[1].font-style: type-tokens.styles.italic,
+          contents: "Software developer & UX/UI designer"
+        }
+
+        dates {
+          contents: "2024 - currently"
+        }
+      }
+
+      company {
+        company-link {
+          label {
+            contents: "Kaytek"
+          }
+        }
+      }
+    }
+
+    number {
+      contents: "01"
+    }
+
+    projects {
+      overrides: [
+        insert(project-2, after = ec.experience-card.projects.project-1)
+      ],
+
+      project-1 {
+        contents: "Design and development of new functionalities for the company's software platform focused on digitalising processes and organizations of the industrial sector."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5),
+        insert(tag-7, after = tag-6)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Vue.js"
+        }
+      }
+    }
+
+    project-2 = text : ec.experience-card.projects.project-1 {
+      contents: "Analyze and enhance the platform's UX/UI design by identifying areas for improvement, ensuring design consistency, and proposing solutions to optimize user experience and accessibility."
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "Vuetify"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "JavaScript"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "Cypress"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "UI/UX Design"
+      }
+    }
+
+    tag-7 = frame : tag.tag {
+      label {
+        contents: "Figma"
+      }
+    }
+  }
+
+  card-2 = frame : ec.experience-card {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [11, 20],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Full-stack developer"
+        }
+
+        dates {
+          contents: "2021 - 2024"
+        }
+      }
+
+      company {
+        company-link {
+          label {
+            contents: "Zorraquino"
+          }
+        }
+      }
+    }
+
+    number {
+      contents: "02"
+    }
+
+    projects {
+      overrides: [
+        insert(project-2, after = ec.experience-card.projects.project-1),
+        insert(project-3, after = project-2)
+      ],
+
+      project-1 {
+        contents: "Websites development, business logic and leads management for a banking sector client, working hand in hand with design and marketing with focus on UX and conversion."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Vue.js"
+        }
+      }
+    }
+
+    project-2 = text : ec.experience-card.projects.project-1 {
+      contents: "New design system development for a telecommunications business group, creating components and contributing to improve brand consistency and project scalability."
+    }
+
+    project-3 = text : ec.experience-card.projects.project-1 {
+      contents: "Hybrid mobile app development focused on smart boilers, including new functionalities and improving usability."
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "SASS"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "JavaScript"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "PHP"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "MySQL"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+  }
+
+  card-3 = frame : ec.experience-card-plain {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [14, 22],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Graphic & web designer"
+        }
+
+        dates {
+          contents: "2018 - 2020"
+        }
+      }
+
+      company {
+        preposition {
+          contents: "as"
+        }
+
+        company-name {
+          contents: "Freelance"
+        }
+      }
+    }
+
+    number {
+      contents: "03"
+    }
+
+    projects {
+      project-1 {
+        contents: "Collaborating with a freelance designer in branding, web and brand creation processes."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Wordpress"
+        }
+      }
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "HTML"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "Photoshop"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "UX/UI Design"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "Graphic Design"
+      }
+    }
+  }
+
+  card-4 = frame : ec.experience-card-plain {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [10, 19],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Technical architect"
+        }
+
+        dates {
+          contents: "2014 - 2019"
+        }
+      }
+
+      company {
+        preposition {
+          contents: "at"
+        }
+
+        company-name {
+          contents: "ATPO, Mendieta, EKIS"
+        }
+      }
+    }
+
+    number {
+      contents: "04"
+    }
+
+    projects {
+      project-1 {
+        contents: "I took part in interior design, rehabilitation, restoration and heritage research projects."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Interior Design"
+        }
+      }
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "SketchUp"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "Project planning"
+      }
+    }
+  }
+}
+
+@with-context(width="1180", appearance="light")
+desktop-light = frame {
+  left: 880px,
+  top: 0px,
+  width: 1084px,
+  layout: {stack: {direction: .column}},
+  fill: colors.roles.bg,
+  padding: spacing.space.s,
+  children: [
+    site-menu,
+    gap,
+    social-1,
+    social-2,
+    social-3,
+    card-1,
+    card-2,
+    card-3,
+    card-4
+  ],
+
+  site-menu = frame : menu.menu-desktop {}
+
+  gap = frame {
+    width: 100%,
+    height: 48px
+  }
+
+  social-1 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "LinkedIn"
+    }
+  }
+
+  social-2 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "Github"
+    }
+  }
+
+  social-3 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "Behance"
+    }
+  }
+
+  card-1 = frame : ec.experience-card-desktop {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [9, 18],
+          subrange[1].range: [27, 35],
+          subrange[0].font-style: type-tokens.styles.italic,
+          subrange[1].font-style: type-tokens.styles.italic,
+          width: 80.1%,
+          contents: "Software developer & UX/UI designer"
+        }
+
+        dates {
+          width: 18.3%,
+          contents: "2024 - currently"
+        }
+      }
+
+      company {
+        company-link {
+          label {
+            contents: "Kaytek"
+          }
+        }
+      }
+    }
+
+    number {
+      contents: "01"
+    }
+
+    projects {
+      overrides: [
+        insert(project-2, after = ec.experience-card.projects.project-1)
+      ],
+
+      project-1 {
+        contents: "Design and development of new functionalities for the company's software platform focused on digitalising processes and organizations of the industrial sector."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5),
+        insert(tag-7, after = tag-6)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Vue.js"
+        }
+      }
+    }
+
+    project-2 = text : ec.experience-card.projects.project-1 {
+      contents: "Analyze and enhance the platform's UX/UI design by identifying areas for improvement, ensuring design consistency, and proposing solutions to optimize user experience and accessibility."
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "Vuetify"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "JavaScript"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "Cypress"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "UI/UX Design"
+      }
+    }
+
+    tag-7 = frame : tag.tag {
+      label {
+        contents: "Figma"
+      }
+    }
+  }
+
+  card-2 = frame : ec.experience-card-desktop {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [11, 20],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Full-stack developer"
+        }
+
+        dates {
+          contents: "2021 - 2024"
+        }
+      }
+
+      company {
+        company-link {
+          label {
+            contents: "Zorraquino"
+          }
+        }
+      }
+    }
+
+    number {
+      contents: "02"
+    }
+
+    projects {
+      overrides: [
+        insert(project-2, after = ec.experience-card.projects.project-1),
+        insert(project-3, after = project-2)
+      ],
+
+      project-1 {
+        contents: "Websites development, business logic and leads management for a banking sector client, working hand in hand with design and marketing with focus on UX and conversion."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Vue.js"
+        }
+      }
+    }
+
+    project-2 = text : ec.experience-card.projects.project-1 {
+      contents: "New design system development for a telecommunications business group, creating components and contributing to improve brand consistency and project scalability."
+    }
+
+    project-3 = text : ec.experience-card.projects.project-1 {
+      contents: "Hybrid mobile app development focused on smart boilers, including new functionalities and improving usability."
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "SASS"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "JavaScript"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "PHP"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "MySQL"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+  }
+
+  card-3 = frame : ec.experience-card-plain-desktop {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [14, 22],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Graphic & web designer"
+        }
+
+        dates {
+          contents: "2018 - 2020"
+        }
+      }
+
+      company {
+        preposition {
+          contents: "as"
+        }
+
+        company-name {
+          contents: "Freelance"
+        }
+      }
+    }
+
+    number {
+      contents: "03"
+    }
+
+    projects {
+      project-1 {
+        contents: "Collaborating with a freelance designer in branding, web and brand creation processes."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Wordpress"
+        }
+      }
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "HTML"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "Photoshop"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "UX/UI Design"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "Graphic Design"
+      }
+    }
+  }
+
+  card-4 = frame : ec.experience-card-plain-desktop {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [10, 19],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Technical architect"
+        }
+
+        dates {
+          contents: "2014 - 2019"
+        }
+      }
+
+      company {
+        preposition {
+          contents: "at"
+        }
+
+        company-name {
+          contents: "ATPO, Mendieta, EKIS"
+        }
+      }
+    }
+
+    number {
+      contents: "04"
+    }
+
+    projects {
+      project-1 {
+        contents: "I took part in interior design, rehabilitation, restoration and heritage research projects."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Interior Design"
+        }
+      }
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "SketchUp"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "Project planning"
+      }
+    }
+  }
+}
+
+@with-context(width="1180", appearance="dark")
+desktop-dark = frame {
+  left: 2204px,
+  top: 0px,
+  width: 1084px,
+  layout: {stack: {direction: .column}},
+  fill: colors.roles.bg,
+  padding: spacing.space.s,
+  children: [
+    site-menu,
+    gap,
+    social-1,
+    social-2,
+    social-3,
+    card-1,
+    card-2,
+    card-3,
+    card-4
+  ],
+
+  site-menu = frame : menu.menu-desktop {}
+
+  gap = frame {
+    width: 100%,
+    height: 48px
+  }
+
+  social-1 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "LinkedIn"
+    }
+  }
+
+  social-2 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "Github"
+    }
+  }
+
+  social-3 = frame : social.socials-nav-item {
+    width: 100%,
+
+    label {
+      contents: "Behance"
+    }
+  }
+
+  card-1 = frame : ec.experience-card-desktop {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [9, 18],
+          subrange[1].range: [27, 35],
+          subrange[0].font-style: type-tokens.styles.italic,
+          subrange[1].font-style: type-tokens.styles.italic,
+          width: 80.1%,
+          contents: "Software developer & UX/UI designer"
+        }
+
+        dates {
+          width: 18.3%,
+          contents: "2024 - currently"
+        }
+      }
+
+      company {
+        company-link {
+          label {
+            contents: "Kaytek"
+          }
+        }
+      }
+    }
+
+    number {
+      contents: "01"
+    }
+
+    projects {
+      overrides: [
+        insert(project-2, after = ec.experience-card.projects.project-1)
+      ],
+
+      project-1 {
+        contents: "Design and development of new functionalities for the company's software platform focused on digitalising processes and organizations of the industrial sector."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5),
+        insert(tag-7, after = tag-6)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Vue.js"
+        }
+      }
+    }
+
+    project-2 = text : ec.experience-card.projects.project-1 {
+      contents: "Analyze and enhance the platform's UX/UI design by identifying areas for improvement, ensuring design consistency, and proposing solutions to optimize user experience and accessibility."
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "Vuetify"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "JavaScript"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "Cypress"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "UI/UX Design"
+      }
+    }
+
+    tag-7 = frame : tag.tag {
+      label {
+        contents: "Figma"
+      }
+    }
+  }
+
+  card-2 = frame : ec.experience-card-desktop {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [11, 20],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Full-stack developer"
+        }
+
+        dates {
+          contents: "2021 - 2024"
+        }
+      }
+
+      company {
+        company-link {
+          label {
+            contents: "Zorraquino"
+          }
+        }
+      }
+    }
+
+    number {
+      contents: "02"
+    }
+
+    projects {
+      overrides: [
+        insert(project-2, after = ec.experience-card.projects.project-1),
+        insert(project-3, after = project-2)
+      ],
+
+      project-1 {
+        contents: "Websites development, business logic and leads management for a banking sector client, working hand in hand with design and marketing with focus on UX and conversion."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Vue.js"
+        }
+      }
+    }
+
+    project-2 = text : ec.experience-card.projects.project-1 {
+      contents: "New design system development for a telecommunications business group, creating components and contributing to improve brand consistency and project scalability."
+    }
+
+    project-3 = text : ec.experience-card.projects.project-1 {
+      contents: "Hybrid mobile app development focused on smart boilers, including new functionalities and improving usability."
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "SASS"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "JavaScript"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "PHP"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "MySQL"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+  }
+
+  card-3 = frame : ec.experience-card-plain-desktop {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [14, 22],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Graphic & web designer"
+        }
+
+        dates {
+          contents: "2018 - 2020"
+        }
+      }
+
+      company {
+        preposition {
+          contents: "as"
+        }
+
+        company-name {
+          contents: "Freelance"
+        }
+      }
+    }
+
+    number {
+      contents: "03"
+    }
+
+    projects {
+      project-1 {
+        contents: "Collaborating with a freelance designer in branding, web and brand creation processes."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2),
+        insert(tag-4, after = tag-3),
+        insert(tag-5, after = tag-4),
+        insert(tag-6, after = tag-5)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Wordpress"
+        }
+      }
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "CSS"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "HTML"
+      }
+    }
+
+    tag-4 = frame : tag.tag {
+      label {
+        contents: "Photoshop"
+      }
+    }
+
+    tag-5 = frame : tag.tag {
+      label {
+        contents: "UX/UI Design"
+      }
+    }
+
+    tag-6 = frame : tag.tag {
+      label {
+        contents: "Graphic Design"
+      }
+    }
+  }
+
+  card-4 = frame : ec.experience-card-plain-desktop {
+    width: 100%,
+
+    heading {
+      top-row {
+        title {
+          subrange[0].range: [10, 19],
+          subrange[0].font-style: type-tokens.styles.italic,
+          contents: "Technical architect"
+        }
+
+        dates {
+          contents: "2014 - 2019"
+        }
+      }
+
+      company {
+        preposition {
+          contents: "at"
+        }
+
+        company-name {
+          contents: "ATPO, Mendieta, EKIS"
+        }
+      }
+    }
+
+    number {
+      contents: "04"
+    }
+
+    projects {
+      project-1 {
+        contents: "I took part in interior design, rehabilitation, restoration and heritage research projects."
+      }
+    }
+
+    tags {
+      overrides: [
+        insert(tag-2, after = ec.experience-card.tags.tag-1),
+        insert(tag-3, after = tag-2)
+      ],
+
+      tag-1 {
+        label {
+          contents: "Interior Design"
+        }
+      }
+    }
+
+    tag-2 = frame : tag.tag {
+      label {
+        contents: "SketchUp"
+      }
+    }
+
+    tag-3 = frame : tag.tag {
+      label {
+        contents: "Project planning"
+      }
+    }
+  }
+}

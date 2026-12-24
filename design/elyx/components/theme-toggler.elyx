@@ -1,0 +1,31 @@
+import "design/elyx/tokens/colors.elyx" as colors
+import "design/elyx/tokens/spacing.elyx" as spacing
+import "design/elyx/icons/moon.svg" as moon
+import "design/elyx/icons/sun.svg" as sun
+
+export theme-toggler = frame {
+  left: 0px,
+  top: 0px,
+  width: 28px,
+  height: 28px,
+  corner-radius: spacing.radius.toggle,
+  children: [moon-glyph, sun-glyph],
+
+  moon-glyph = asset {
+    left: 0px,
+    top: 0px,
+    width: 28px,
+    height: 28px,
+    fill: colors.toggle.moon,
+    contents: moon
+  }
+
+  sun-glyph = asset {
+    left: 0px,
+    top: 0px,
+    width: 28px,
+    height: 28px,
+    fill: colors.toggle.sun,
+    contents: sun
+  }
+}

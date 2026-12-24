@@ -1,0 +1,1353 @@
+use "public/fonts/Inter-Regular.ttf"
+use "public/fonts/Inter-Light.ttf"
+use "design/fonts/TRJNDaVinci-Regular.woff"
+use "design/fonts/TRJNDaVinci-Italic-fixed.otf"
+
+import "design/elyx/tokens/colors.elyx" as colors
+import "design/elyx/tokens/typography.elyx" as type-tokens
+import "design/elyx/tokens/spacing.elyx" as spacing
+import "design/elyx/components/experience-card.elyx" as ec
+import "design/elyx/components/tag.elyx" as tag
+import "design/elyx/components/menu.elyx" as menu
+import "design/elyx/components/socials-nav-item.elyx" as social
+import "src/assets/images/leire.jpg" as photo
+
+@with-context(width, appearance="light")
+export home-320 = frame {
+  left: 0px,
+  top: 0px,
+  width: 320px,
+  layout: {stack: {direction: .column}},
+  fill: colors.roles.bg,
+  padding: spacing.fluid.page-pad,
+  children: [site-header, about-section, experience-section, site-footer],
+
+  site-header = frame {
+    width: 100%,
+    layout: {stack: {direction: .column}},
+    padding: [spacing.fluid.header-pad-top, 16px, 16px],
+    children: [header-top, headline],
+
+    header-top = frame {
+      width: 100%,
+      height: 87.5px,
+      children: [person-name, person-role, site-menu],
+
+      person-name = text {
+        left: 0px,
+        top: 10.7px,
+        width: .auto,
+        fill: colors.roles.text-color,
+        border: {
+          color: colors.roles.text-color,
+          width: 0.25px,
+          position: .center
+        },
+        contents: "Leire Ordeñana",
+        font-size: type-tokens.sizes.text-xs,
+        font-family: type-tokens.fonts.title,
+        font-style: type-tokens.styles.italic,
+        line-height: type-tokens.leading.base
+      }
+
+      person-role = text {
+        left: 0px,
+        top: 53.1px,
+        width: .auto,
+        fill: colors.roles.text-color,
+        border: {
+          color: colors.roles.text-color,
+          width: 0.25px,
+          position: .center
+        },
+        contents: "Front-end developer & UI/UX designer",
+        font-size: type-tokens.sizes.text-xs,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+
+      site-menu = frame : menu.menu {
+        top: 5.9px,
+        right: 0px
+      }
+    }
+
+    headline = text {
+      width: 100%,
+      fill: colors.roles.text-color,
+      border: {color: colors.roles.text-color, width: 0.8px, position: .center},
+      subrange: [
+        {
+          range: [30, 39],
+          font-style: type-tokens.styles.italic,
+          fill: colors.roles.accent,
+          border: {color: colors.roles.accent, width: 0.8px, position: .center}
+        },
+        {
+          range: [44, 48],
+          font-style: type-tokens.styles.italic,
+          fill: colors.roles.accent,
+          border: {color: colors.roles.accent, width: 0.8px, position: .center}
+        }
+      ],
+      contents: "I build digital products with\nintention and care",
+      font-size: type-tokens.sizes.text-hero,
+      font-family: type-tokens.fonts.title,
+      font-style: type-tokens.styles.regular,
+      line-height: 1.17
+    }
+  }
+
+  about-section = frame {
+    width: 100%,
+    layout: {stack: {direction: .column}},
+    padding: [24px, 16px, 53.6px],
+    children: [about-intro, about-facts, about-context, socials],
+
+    about-intro = frame {
+      width: 100%,
+      layout: {stack: {direction: .column, item-gap: 24px}},
+      children: [intro-role, intro-job],
+
+      intro-role = text {
+        width: 100%,
+        fill: colors.roles.text-color,
+        contents: "Passionate about crafting user-focused experiences and driving strategy-led creative processes.",
+        font-size: type-tokens.sizes.text-l,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+
+      intro-job = text {
+        width: 100%,
+        fill: colors.roles.text-color,
+        subrange: {
+          range: [21, 27],
+          font-family: type-tokens.fonts.body-strong,
+          font-style: type-tokens.styles.regular,
+          underline: .single,
+          fill: colors.roles.link
+        },
+        contents: "Currently working at Kaytek, an innovative startup focused on smart factory solutions.",
+        font-size: type-tokens.sizes.text-l,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+    }
+
+    about-facts = frame {
+      width: 100%,
+      layout: {stack: {direction: .column, item-gap: 32px}},
+      padding: [48px, 0px],
+      children: [years, expertise],
+
+      years = frame {
+        width: 100%,
+        layout: {stack: {direction: .column}},
+        children: [years-title, years-value],
+
+        years-title = text {
+          width: 100%,
+          fill: colors.roles.text-color,
+          border: {
+            color: colors.roles.text-color,
+            width: 0.4px,
+            position: .center
+          },
+          contents: "Years of experience",
+          font-size: type-tokens.sizes.text-l,
+          font-family: type-tokens.fonts.body,
+          font-style: type-tokens.styles.light,
+          line-height: type-tokens.leading.base
+        }
+
+        years-value = text {
+          width: 100%,
+          fill: colors.roles.accent,
+          contents: "5+",
+          font-size: type-tokens.sizes.text-2xl,
+          font-family: type-tokens.fonts.body,
+          font-style: type-tokens.styles.light,
+          line-height: type-tokens.leading.base
+        }
+      }
+
+      expertise = frame {
+        width: 100%,
+        layout: {stack: {direction: .column}},
+        children: [expertise-title, web, software, uxui],
+
+        expertise-title = text {
+          width: 100%,
+          fill: colors.roles.text-color,
+          border: {
+            color: colors.roles.text-color,
+            width: 0.4px,
+            position: .center
+          },
+          contents: "Specialized in",
+          font-size: type-tokens.sizes.text-l,
+          font-family: type-tokens.fonts.body,
+          font-style: type-tokens.styles.light,
+          line-height: type-tokens.leading.base
+        }
+
+        web = text {
+          width: 100%,
+          fill: colors.roles.accent,
+          subrange: {range: [4, 16], font-style: type-tokens.styles.italic},
+          contents: "Web development.",
+          font-size: type-tokens.sizes.text-2xl,
+          font-family: type-tokens.fonts.title,
+          font-style: type-tokens.styles.regular,
+          line-height: 1.2
+        }
+
+        software = text {
+          width: 100%,
+          fill: colors.roles.accent,
+          subrange: {range: [9, 21], font-style: type-tokens.styles.italic},
+          contents: "Software engineering.",
+          font-size: type-tokens.sizes.text-2xl,
+          font-family: type-tokens.fonts.title,
+          font-style: type-tokens.styles.regular,
+          line-height: 1.2
+        }
+
+        uxui = text {
+          width: 100%,
+          fill: colors.roles.accent,
+          subrange: {range: [6, 13], font-style: type-tokens.styles.italic},
+          contents: "UX/UI design.",
+          font-size: type-tokens.sizes.text-2xl,
+          font-family: type-tokens.fonts.title,
+          font-style: type-tokens.styles.regular,
+          line-height: 1.2
+        }
+      }
+    }
+
+    about-context = frame {
+      width: 100%,
+      layout: {stack: {direction: .column, item-gap: 24px}},
+      children: [context, goal],
+
+      context = text {
+        width: 100%,
+        fill: colors.roles.text-color,
+        contents: "Versatile and detail-oriented self-taught programmer with prior experience in the architecture, research and design sectors.",
+        font-size: type-tokens.sizes.text-l,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+
+      goal = text {
+        width: 100%,
+        fill: colors.roles.text-color,
+        contents: "Motivated to work on a team focused on good practices, continuous learning, feedback-driven culture and transparency.",
+        font-size: type-tokens.sizes.text-l,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+    }
+
+    socials = frame {
+      width: 100%,
+      layout: {stack: {direction: .column}},
+      padding-top: 24px,
+      children: [social-1, social-2, social-3, photo-row],
+
+      social-1 = frame : social.socials-nav-item {
+        width: 100%,
+
+        label {
+          contents: "LinkedIn"
+        }
+      }
+
+      social-2 = frame : social.socials-nav-item {
+        width: 100%,
+
+        label {
+          contents: "Github"
+        }
+      }
+
+      social-3 = frame : social.socials-nav-item {
+        width: 100%,
+
+        label {
+          contents: "Behance"
+        }
+      }
+
+      photo-row = frame {
+        width: 100%,
+        layout: {stack: {justify-content: .end}},
+        padding-top: 48px,
+        children: portrait,
+
+        portrait = frame {
+          width: 50%,
+          height: 95.3px,
+          fill: {image: {ref: photo}}
+        }
+      }
+    }
+  }
+
+  experience-section = frame {
+    width: 100%,
+    layout: {stack: {direction: .column}},
+    padding: [0px, 16px],
+    children: experience-list,
+
+    experience-list = frame {
+      width: 100%,
+      layout: {stack: {direction: .column}},
+      border: {color: colors.roles.border, sides: .top},
+      padding-top: 1px,
+      children: [card-1, card-2, card-3, card-4],
+
+      card-1 = frame : ec.experience-card {
+        width: 100%,
+
+        heading {
+          top-row {
+            title {
+              subrange[0].range: [9, 18],
+              subrange[1].range: [27, 35],
+              subrange[0].font-style: type-tokens.styles.italic,
+              subrange[1].font-style: type-tokens.styles.italic,
+              contents: "Software developer & UX/UI designer"
+            }
+
+            dates {
+              contents: "2024 - currently"
+            }
+          }
+
+          company {
+            company-link {
+              label {
+                contents: "Kaytek"
+              }
+            }
+          }
+        }
+
+        number {
+          contents: "01"
+        }
+
+        projects {
+          overrides: [
+            insert(project-2, after = ec.experience-card.projects.project-1)
+          ],
+
+          project-1 {
+            contents: "Design and development of new functionalities for the company's software platform focused on digitalising processes and organizations of the industrial sector."
+          }
+        }
+
+        tags {
+          overrides: [
+            insert(tag-2, after = ec.experience-card.tags.tag-1),
+            insert(tag-3, after = tag-2),
+            insert(tag-4, after = tag-3),
+            insert(tag-5, after = tag-4),
+            insert(tag-6, after = tag-5),
+            insert(tag-7, after = tag-6)
+          ],
+
+          tag-1 {
+            label {
+              contents: "Vue.js"
+            }
+          }
+        }
+
+        project-2 = text : ec.experience-card.projects.project-1 {
+          contents: "Analyze and enhance the platform's UX/UI design by identifying areas for improvement, ensuring design consistency, and proposing solutions to optimize user experience and accessibility."
+        }
+
+        tag-2 = frame : tag.tag {
+          label {
+            contents: "Vuetify"
+          }
+        }
+
+        tag-3 = frame : tag.tag {
+          label {
+            contents: "JavaScript"
+          }
+        }
+
+        tag-4 = frame : tag.tag {
+          label {
+            contents: "CSS"
+          }
+        }
+
+        tag-5 = frame : tag.tag {
+          label {
+            contents: "Cypress"
+          }
+        }
+
+        tag-6 = frame : tag.tag {
+          label {
+            contents: "UI/UX Design"
+          }
+        }
+
+        tag-7 = frame : tag.tag {
+          label {
+            contents: "Figma"
+          }
+        }
+      }
+
+      card-2 = frame : ec.experience-card {
+        width: 100%,
+
+        heading {
+          top-row {
+            title {
+              subrange[0].range: [11, 20],
+              subrange[0].font-style: type-tokens.styles.italic,
+              contents: "Full-stack developer"
+            }
+
+            dates {
+              contents: "2021 - 2024"
+            }
+          }
+
+          company {
+            company-link {
+              label {
+                contents: "Zorraquino"
+              }
+            }
+          }
+        }
+
+        number {
+          contents: "02"
+        }
+
+        projects {
+          overrides: [
+            insert(project-2, after = ec.experience-card.projects.project-1),
+            insert(project-3, after = project-2)
+          ],
+
+          project-1 {
+            contents: "Websites development, business logic and leads management for a banking sector client, working hand in hand with design and marketing with focus on UX and conversion."
+          }
+        }
+
+        tags {
+          overrides: [
+            insert(tag-2, after = ec.experience-card.tags.tag-1),
+            insert(tag-3, after = tag-2),
+            insert(tag-4, after = tag-3),
+            insert(tag-5, after = tag-4),
+            insert(tag-6, after = tag-5)
+          ],
+
+          tag-1 {
+            label {
+              contents: "Vue.js"
+            }
+          }
+        }
+
+        project-2 = text : ec.experience-card.projects.project-1 {
+          contents: "New design system development for a telecommunications business group, creating components and contributing to improve brand consistency and project scalability."
+        }
+
+        project-3 = text : ec.experience-card.projects.project-1 {
+          contents: "Hybrid mobile app development focused on smart boilers, including new functionalities and improving usability."
+        }
+
+        tag-2 = frame : tag.tag {
+          label {
+            contents: "SASS"
+          }
+        }
+
+        tag-3 = frame : tag.tag {
+          label {
+            contents: "JavaScript"
+          }
+        }
+
+        tag-4 = frame : tag.tag {
+          label {
+            contents: "PHP"
+          }
+        }
+
+        tag-5 = frame : tag.tag {
+          label {
+            contents: "MySQL"
+          }
+        }
+
+        tag-6 = frame : tag.tag {
+          label {
+            contents: "CSS"
+          }
+        }
+      }
+
+      card-3 = frame : ec.experience-card-plain {
+        width: 100%,
+
+        heading {
+          top-row {
+            title {
+              subrange[0].range: [14, 22],
+              subrange[0].font-style: type-tokens.styles.italic,
+              contents: "Graphic & web designer"
+            }
+
+            dates {
+              contents: "2018 - 2020"
+            }
+          }
+
+          company {
+            preposition {
+              contents: "as"
+            }
+
+            company-name {
+              contents: "Freelance"
+            }
+          }
+        }
+
+        number {
+          contents: "03"
+        }
+
+        projects {
+          project-1 {
+            contents: "Collaborating with a freelance designer in branding, web and brand creation processes."
+          }
+        }
+
+        tags {
+          overrides: [
+            insert(tag-2, after = ec.experience-card.tags.tag-1),
+            insert(tag-3, after = tag-2),
+            insert(tag-4, after = tag-3),
+            insert(tag-5, after = tag-4),
+            insert(tag-6, after = tag-5)
+          ],
+
+          tag-1 {
+            label {
+              contents: "Wordpress"
+            }
+          }
+        }
+
+        tag-2 = frame : tag.tag {
+          label {
+            contents: "CSS"
+          }
+        }
+
+        tag-3 = frame : tag.tag {
+          label {
+            contents: "HTML"
+          }
+        }
+
+        tag-4 = frame : tag.tag {
+          label {
+            contents: "Photoshop"
+          }
+        }
+
+        tag-5 = frame : tag.tag {
+          label {
+            contents: "UX/UI Design"
+          }
+        }
+
+        tag-6 = frame : tag.tag {
+          label {
+            contents: "Graphic Design"
+          }
+        }
+      }
+
+      card-4 = frame : ec.experience-card-plain {
+        width: 100%,
+
+        heading {
+          top-row {
+            title {
+              subrange[0].range: [10, 19],
+              subrange[0].font-style: type-tokens.styles.italic,
+              contents: "Technical architect"
+            }
+
+            dates {
+              contents: "2014 - 2019"
+            }
+          }
+
+          company {
+            preposition {
+              contents: "at"
+            }
+
+            company-name {
+              contents: "ATPO, Mendieta, EKIS"
+            }
+          }
+        }
+
+        number {
+          contents: "04"
+        }
+
+        projects {
+          project-1 {
+            contents: "I took part in interior design, rehabilitation, restoration and heritage research projects."
+          }
+        }
+
+        tags {
+          overrides: [
+            insert(tag-2, after = ec.experience-card.tags.tag-1),
+            insert(tag-3, after = tag-2)
+          ],
+
+          tag-1 {
+            label {
+              contents: "Interior Design"
+            }
+          }
+        }
+
+        tag-2 = frame : tag.tag {
+          label {
+            contents: "SketchUp"
+          }
+        }
+
+        tag-3 = frame : tag.tag {
+          label {
+            contents: "Project planning"
+          }
+        }
+      }
+    }
+  }
+
+  site-footer = frame {
+    width: 100%,
+    layout: {stack: {direction: .column}},
+    padding: [64px, 16px, 40px],
+    children: place,
+
+    place = text {
+      width: 100%,
+      fill: colors.roles.text-color,
+      contents: "🤘🏼 Getxo, Bilbao area",
+      font-size: type-tokens.sizes.text-l,
+      font-family: type-tokens.fonts.body,
+      font-style: type-tokens.styles.light,
+      line-height: type-tokens.leading.base
+    }
+  }
+}
+
+@with-context(width, appearance="dark")
+home-320-dark = frame : home-320 {
+  left: 620px,
+  top: 0px
+}
+
+@with-context(width="1180", appearance="light")
+export home-1180 = frame {
+  left: 1240px,
+  top: 0px,
+  width: 1180px,
+  layout: {stack: {direction: .column}},
+  fill: colors.roles.bg,
+  padding: spacing.fluid.page-pad,
+  children: [site-header, about-section, experience-section, site-footer],
+
+  site-header = frame {
+    width: 100%,
+    layout: {stack: {direction: .column}},
+    padding: [spacing.fluid.header-pad-top, 16px, 16px],
+    children: [header-top, headline],
+
+    header-top = frame {
+      width: 100%,
+      height: 95.1px,
+      children: [person-name, person-role, site-menu],
+
+      person-name = text {
+        left: 0px,
+        top: 11.8px,
+        width: .auto,
+        fill: colors.roles.text-color,
+        border: {
+          color: colors.roles.text-color,
+          width: 0.25px,
+          position: .center
+        },
+        contents: "Leire Ordeñana",
+        font-size: type-tokens.sizes.text-xs,
+        font-family: type-tokens.fonts.title,
+        font-style: type-tokens.styles.italic,
+        line-height: type-tokens.leading.base
+      }
+
+      person-role = text {
+        left: 0px,
+        top: 58.7px,
+        width: .auto,
+        fill: colors.roles.text-color,
+        border: {
+          color: colors.roles.text-color,
+          width: 0.25px,
+          position: .center
+        },
+        contents: "Front-end developer & UI/UX designer",
+        font-size: type-tokens.sizes.text-xs,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+
+      site-menu = frame : menu.menu-desktop {
+        top: 8px,
+        right: 0px
+      }
+    }
+
+    headline = text {
+      width: 1000px,
+      fill: colors.roles.text-color,
+      border: {color: colors.roles.text-color, width: 2.3px, position: .center},
+      subrange: [
+        {
+          range: [30, 39],
+          font-style: type-tokens.styles.italic,
+          fill: colors.roles.accent,
+          border: {color: colors.roles.accent, width: 2.3px, position: .center}
+        },
+        {
+          range: [44, 48],
+          font-style: type-tokens.styles.italic,
+          fill: colors.roles.accent,
+          border: {color: colors.roles.accent, width: 2.3px, position: .center}
+        }
+      ],
+      contents: "I build digital products with\nintention and care",
+      font-size: type-tokens.sizes.text-hero,
+      font-family: type-tokens.fonts.title,
+      font-style: type-tokens.styles.regular,
+      line-height: 1.175
+    }
+  }
+
+  about-section = frame {
+    width: 100%,
+    layout: {stack: {direction: .column}},
+    padding: [80px, 16px, 55.7px],
+    children: [about-intro, about-facts, about-context, socials],
+
+    about-intro = frame {
+      width: 100%,
+      layout: {stack: {item-gap: 87.7px}},
+      children: [intro-role, intro-job],
+
+      intro-role = text {
+        width: 526px,
+        fill: colors.roles.text-color,
+        contents: "Passionate about crafting user-focused experiences and driving strategy-led creative processes.",
+        font-size: type-tokens.sizes.text-l,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+
+      intro-job = text {
+        width: 438.3px,
+        fill: colors.roles.text-color,
+        subrange: {
+          range: [21, 27],
+          font-family: type-tokens.fonts.body-strong,
+          font-style: type-tokens.styles.regular,
+          underline: .single,
+          fill: colors.roles.link
+        },
+        contents: "Currently working at Kaytek, an innovative startup focused on smart factory solutions.",
+        font-size: type-tokens.sizes.text-l,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+    }
+
+    about-facts = frame {
+      width: 100%,
+      layout: {stack: {item-gap: 87.7px}},
+      padding: [80px, 0px, 128px],
+      children: [years, expertise],
+
+      years = frame {
+        width: 263px,
+        layout: {stack: {direction: .column}},
+        children: [years-title, years-value],
+
+        years-title = text {
+          width: 100%,
+          fill: colors.roles.text-color,
+          border: {
+            color: colors.roles.text-color,
+            width: 0.5px,
+            position: .center
+          },
+          contents: "Years of experience",
+          font-size: type-tokens.sizes.text-l,
+          font-family: type-tokens.fonts.body,
+          font-style: type-tokens.styles.light,
+          line-height: type-tokens.leading.base
+        }
+
+        years-value = text {
+          width: 100%,
+          fill: colors.roles.accent,
+          contents: "5+",
+          font-size: type-tokens.sizes.text-2xl,
+          font-family: type-tokens.fonts.body,
+          font-style: type-tokens.styles.light,
+          line-height: type-tokens.leading.base
+        }
+      }
+
+      expertise = frame {
+        width: 613.7px,
+        layout: {stack: {direction: .column}},
+        children: [expertise-title, web, software, uxui],
+
+        expertise-title = text {
+          width: 100%,
+          fill: colors.roles.text-color,
+          border: {
+            color: colors.roles.text-color,
+            width: 0.5px,
+            position: .center
+          },
+          contents: "Specialized in",
+          font-size: type-tokens.sizes.text-l,
+          font-family: type-tokens.fonts.body,
+          font-style: type-tokens.styles.light,
+          line-height: type-tokens.leading.base
+        }
+
+        web = text {
+          width: 100%,
+          fill: colors.roles.accent,
+          subrange: {range: [4, 16], font-style: type-tokens.styles.italic},
+          contents: "Web development.",
+          font-size: type-tokens.sizes.text-2xl,
+          font-family: type-tokens.fonts.title,
+          font-style: type-tokens.styles.regular,
+          line-height: 1.17
+        }
+
+        software = text {
+          width: 100%,
+          fill: colors.roles.accent,
+          subrange: {range: [9, 21], font-style: type-tokens.styles.italic},
+          contents: "Software engineering.",
+          font-size: type-tokens.sizes.text-2xl,
+          font-family: type-tokens.fonts.title,
+          font-style: type-tokens.styles.regular,
+          line-height: 1.17
+        }
+
+        uxui = text {
+          width: 100%,
+          fill: colors.roles.accent,
+          subrange: {range: [6, 13], font-style: type-tokens.styles.italic},
+          contents: "UX/UI design.",
+          font-size: type-tokens.sizes.text-2xl,
+          font-family: type-tokens.fonts.title,
+          font-style: type-tokens.styles.regular,
+          line-height: 1.17
+        }
+      }
+    }
+
+    about-context = frame {
+      width: 100%,
+      layout: {stack: {item-gap: 87.7px}},
+      children: [context, goal],
+
+      context = text {
+        width: 526px,
+        fill: colors.roles.text-color,
+        contents: "Versatile and detail-oriented self-taught programmer with prior experience in the architecture, research and design sectors.",
+        font-size: type-tokens.sizes.text-l,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+
+      goal = text {
+        width: 438.3px,
+        fill: colors.roles.text-color,
+        contents: "Motivated to work on a team focused on good practices, continuous learning, feedback-driven culture and transparency.",
+        font-size: type-tokens.sizes.text-l,
+        font-family: type-tokens.fonts.body,
+        font-style: type-tokens.styles.light,
+        line-height: type-tokens.leading.base
+      }
+    }
+
+    socials = frame {
+      width: 100%,
+      layout: {stack: {direction: .column}},
+      padding-top: 64px,
+      children: [social-1, social-2, social-3, photo-row],
+
+      social-1 = frame : social.socials-nav-item {
+        width: 100%,
+
+        label {
+          contents: "LinkedIn"
+        }
+      }
+
+      social-2 = frame : social.socials-nav-item {
+        width: 100%,
+
+        label {
+          contents: "Github"
+        }
+      }
+
+      social-3 = frame : social.socials-nav-item {
+        width: 100%,
+
+        label {
+          contents: "Behance"
+        }
+      }
+
+      photo-row = frame {
+        width: 100%,
+        layout: {stack: {justify-content: .end}},
+        padding-top: 56px,
+        children: portrait,
+
+        portrait = frame {
+          width: 50%,
+          height: 348.1px,
+          fill: {image: {ref: photo}}
+        }
+      }
+    }
+  }
+
+  experience-section = frame {
+    width: 100%,
+    layout: {stack: {direction: .column}},
+    padding: [0px, 16px],
+    children: experience-list,
+
+    experience-list = frame {
+      width: 100%,
+      layout: {stack: {direction: .column}},
+      border: {color: colors.roles.border, sides: .top},
+      padding-top: 1px,
+      children: [card-1, card-2, card-3, card-4],
+
+      card-1 = frame : ec.experience-card-desktop {
+        width: 100%,
+
+        heading {
+          top-row {
+            title {
+              subrange[0].range: [9, 18],
+              subrange[1].range: [27, 35],
+              subrange[0].font-style: type-tokens.styles.italic,
+              subrange[1].font-style: type-tokens.styles.italic,
+              width: 80.1%,
+              contents: "Software developer & UX/UI designer"
+            }
+
+            dates {
+              width: 18.3%,
+              contents: "2024 - currently"
+            }
+          }
+
+          company {
+            company-link {
+              label {
+                contents: "Kaytek"
+              }
+            }
+          }
+        }
+
+        number {
+          contents: "01"
+        }
+
+        projects {
+          overrides: [
+            insert(project-2, after = ec.experience-card.projects.project-1)
+          ],
+
+          project-1 {
+            contents: "Design and development of new functionalities for the company's software platform focused on digitalising processes and organizations of the industrial sector."
+          }
+        }
+
+        tags {
+          overrides: [
+            insert(tag-2, after = ec.experience-card.tags.tag-1),
+            insert(tag-3, after = tag-2),
+            insert(tag-4, after = tag-3),
+            insert(tag-5, after = tag-4),
+            insert(tag-6, after = tag-5),
+            insert(tag-7, after = tag-6)
+          ],
+
+          tag-1 {
+            label {
+              contents: "Vue.js"
+            }
+          }
+        }
+
+        project-2 = text : ec.experience-card.projects.project-1 {
+          contents: "Analyze and enhance the platform's UX/UI design by identifying areas for improvement, ensuring design consistency, and proposing solutions to optimize user experience and accessibility."
+        }
+
+        tag-2 = frame : tag.tag {
+          label {
+            contents: "Vuetify"
+          }
+        }
+
+        tag-3 = frame : tag.tag {
+          label {
+            contents: "JavaScript"
+          }
+        }
+
+        tag-4 = frame : tag.tag {
+          label {
+            contents: "CSS"
+          }
+        }
+
+        tag-5 = frame : tag.tag {
+          label {
+            contents: "Cypress"
+          }
+        }
+
+        tag-6 = frame : tag.tag {
+          label {
+            contents: "UI/UX Design"
+          }
+        }
+
+        tag-7 = frame : tag.tag {
+          label {
+            contents: "Figma"
+          }
+        }
+      }
+
+      card-2 = frame : ec.experience-card-desktop {
+        width: 100%,
+
+        heading {
+          top-row {
+            title {
+              subrange[0].range: [11, 20],
+              subrange[0].font-style: type-tokens.styles.italic,
+              contents: "Full-stack developer"
+            }
+
+            dates {
+              contents: "2021 - 2024"
+            }
+          }
+
+          company {
+            company-link {
+              label {
+                contents: "Zorraquino"
+              }
+            }
+          }
+        }
+
+        number {
+          contents: "02"
+        }
+
+        projects {
+          overrides: [
+            insert(project-2, after = ec.experience-card.projects.project-1),
+            insert(project-3, after = project-2)
+          ],
+
+          project-1 {
+            contents: "Websites development, business logic and leads management for a banking sector client, working hand in hand with design and marketing with focus on UX and conversion."
+          }
+        }
+
+        tags {
+          overrides: [
+            insert(tag-2, after = ec.experience-card.tags.tag-1),
+            insert(tag-3, after = tag-2),
+            insert(tag-4, after = tag-3),
+            insert(tag-5, after = tag-4),
+            insert(tag-6, after = tag-5)
+          ],
+
+          tag-1 {
+            label {
+              contents: "Vue.js"
+            }
+          }
+        }
+
+        project-2 = text : ec.experience-card.projects.project-1 {
+          contents: "New design system development for a telecommunications business group, creating components and contributing to improve brand consistency and project scalability."
+        }
+
+        project-3 = text : ec.experience-card.projects.project-1 {
+          contents: "Hybrid mobile app development focused on smart boilers, including new functionalities and improving usability."
+        }
+
+        tag-2 = frame : tag.tag {
+          label {
+            contents: "SASS"
+          }
+        }
+
+        tag-3 = frame : tag.tag {
+          label {
+            contents: "JavaScript"
+          }
+        }
+
+        tag-4 = frame : tag.tag {
+          label {
+            contents: "PHP"
+          }
+        }
+
+        tag-5 = frame : tag.tag {
+          label {
+            contents: "MySQL"
+          }
+        }
+
+        tag-6 = frame : tag.tag {
+          label {
+            contents: "CSS"
+          }
+        }
+      }
+
+      card-3 = frame : ec.experience-card-plain-desktop {
+        width: 100%,
+
+        heading {
+          top-row {
+            title {
+              subrange[0].range: [14, 22],
+              subrange[0].font-style: type-tokens.styles.italic,
+              contents: "Graphic & web designer"
+            }
+
+            dates {
+              contents: "2018 - 2020"
+            }
+          }
+
+          company {
+            preposition {
+              contents: "as"
+            }
+
+            company-name {
+              contents: "Freelance"
+            }
+          }
+        }
+
+        number {
+          contents: "03"
+        }
+
+        projects {
+          project-1 {
+            contents: "Collaborating with a freelance designer in branding, web and brand creation processes."
+          }
+        }
+
+        tags {
+          overrides: [
+            insert(tag-2, after = ec.experience-card.tags.tag-1),
+            insert(tag-3, after = tag-2),
+            insert(tag-4, after = tag-3),
+            insert(tag-5, after = tag-4),
+            insert(tag-6, after = tag-5)
+          ],
+
+          tag-1 {
+            label {
+              contents: "Wordpress"
+            }
+          }
+        }
+
+        tag-2 = frame : tag.tag {
+          label {
+            contents: "CSS"
+          }
+        }
+
+        tag-3 = frame : tag.tag {
+          label {
+            contents: "HTML"
+          }
+        }
+
+        tag-4 = frame : tag.tag {
+          label {
+            contents: "Photoshop"
+          }
+        }
+
+        tag-5 = frame : tag.tag {
+          label {
+            contents: "UX/UI Design"
+          }
+        }
+
+        tag-6 = frame : tag.tag {
+          label {
+            contents: "Graphic Design"
+          }
+        }
+      }
+
+      card-4 = frame : ec.experience-card-plain-desktop {
+        width: 100%,
+
+        heading {
+          top-row {
+            title {
+              subrange[0].range: [10, 19],
+              subrange[0].font-style: type-tokens.styles.italic,
+              contents: "Technical architect"
+            }
+
+            dates {
+              contents: "2014 - 2019"
+            }
+          }
+
+          company {
+            preposition {
+              contents: "at"
+            }
+
+            company-name {
+              contents: "ATPO, Mendieta, EKIS"
+            }
+          }
+        }
+
+        number {
+          contents: "04"
+        }
+
+        projects {
+          project-1 {
+            contents: "I took part in interior design, rehabilitation, restoration and heritage research projects."
+          }
+        }
+
+        tags {
+          overrides: [
+            insert(tag-2, after = ec.experience-card.tags.tag-1),
+            insert(tag-3, after = tag-2)
+          ],
+
+          tag-1 {
+            label {
+              contents: "Interior Design"
+            }
+          }
+        }
+
+        tag-2 = frame : tag.tag {
+          label {
+            contents: "SketchUp"
+          }
+        }
+
+        tag-3 = frame : tag.tag {
+          label {
+            contents: "Project planning"
+          }
+        }
+      }
+    }
+  }
+
+  site-footer = frame {
+    width: 100%,
+    layout: {stack: {direction: .column}},
+    padding: [80px, 16px, 48px],
+    children: place,
+
+    place = text {
+      width: 100%,
+      fill: colors.roles.text-color,
+      contents: "🤘🏼 Getxo, Bilbao area",
+      font-size: type-tokens.sizes.text-l,
+      font-family: type-tokens.fonts.body,
+      font-style: type-tokens.styles.light,
+      line-height: type-tokens.leading.base
+    }
+  }
+}
+
+@with-context(width="1180", appearance="dark")
+home-1180-dark = frame : home-1180 {
+  left: 2660px,
+  top: 0px
+}
